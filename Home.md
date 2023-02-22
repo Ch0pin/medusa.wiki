@@ -9,6 +9,7 @@ It can be used to:
 
 In simple words, to cover 90% of your needs during an Android's application review. 
 
+
 <img src="https://raw.githubusercontent.com/Ch0pin/medusa/master/libraries/logo.svg" width ="1835" height="508">
 
 Logo Credits: https://www.linkedin.com/in/rafael-c-ferreira
