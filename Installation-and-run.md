@@ -1,8 +1,8 @@
 Medusa requires a Frida server to run in a rooted mobile device or emulator. Download the Frida server binary for your device's architecture from [here](https://github.com/frida/frida/releases), push it in your device (adb push binary /data/local/tmp), chmod it to executable and you are ready to go. You can find thousands of tutorials on how to do that so I am stoping it here. 
 
-## Installing Medusa: 
+## Installing Medusa
 
-1. Clone Medusa's repo
+1. Clone the Medusa repo
 
 $git clone https://github.com/Ch0pin/medusa.git
 
@@ -12,6 +12,7 @@ $git clone https://github.com/Ch0pin/medusa.git
 $pip install -r requirements.txt 
 
 ## Running medusa
+
 If everything goes as expected you can run medusa in one of the following ways:
 1. Chmod the /medusa/medusa shell script to executable and run it (you can also add it in your path, so it can run from anywhere)
 2. Run the medusa python script $python3 /medusa/medusa.py 
@@ -27,7 +28,6 @@ Mango is the complementary script of medusa that can be used to perform various 
 If you are not using mango for first time, you can give as a parameter the db file created from the previous session:
 
 $mango mypapps.db 
-
 
 
 
