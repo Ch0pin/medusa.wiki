@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/Ch0pin/medusa/master/libraries/logo.svg" width ="1835" height="508">
+
+Logo Credits: https://www.linkedin.com/in/rafael-c-ferreira
+
 MEDUSA is an Extensible and Modularised framework that automates processes and techniques practiced during the dynamic analysis of Android Applications. It consists of multiple modules that can be combined into a single script and run during a Frida session. 
 
 It can be used to:
@@ -7,16 +11,13 @@ It can be used to:
 - Manage and categorise hooks by adding them in to modules
 - Automate long taking / boring processes 
 
-In simple words, to cover 90% of your needs during an Android's application review. 
+Combined with mango, its twin brother, it can cover 90% of your needs during an Android's application review:
 
-
-<img src="https://raw.githubusercontent.com/Ch0pin/medusa/master/libraries/logo.svg" width ="1835" height="508">
-
-Logo Credits: https://www.linkedin.com/in/rafael-c-ferreira
-
-Medusa requires a Frida server to run in a rooted mobile device or emulator. Download the Frida server binary for your device's architecture from [here](https://github.com/frida/frida/releases), push it in your device (adb push binary /data/local/tmp), chmod it to executable and you are ready to go. You can find thousands of tutorials on how to do that so I am stoping it here. 
+![Screenshot 2023-02-22 at 09 08 42](https://user-images.githubusercontent.com/4659186/220573848-8f0d83b0-dde2-4c1b-b3ed-1940c7f791b5.png)
 
 # Installation
+
+Medusa requires a Frida server to run in a rooted mobile device or emulator. Download the Frida server binary for your device's architecture from [here](https://github.com/frida/frida/releases), push it in your device (adb push binary /data/local/tmp), chmod it to executable and you are ready to go. You can find thousands of tutorials on how to do that so I am stoping it here. 
 
 1. Clone the Medusa repo
 
