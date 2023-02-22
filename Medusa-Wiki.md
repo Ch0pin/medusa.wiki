@@ -9,7 +9,7 @@ It can be used to:
 - Automate the creation of complex Frida scripts
 - Inspect the application's memory 
 - Manage and categorise hooks by adding them in to modules
-- Automate long taking / boring processes 
+- Automate long-taking / boring processes 
 
 Combined with mango, its twin brother, it can cover 90% of your needs during an Android's application review:
 
@@ -33,20 +33,23 @@ $pip install -r requirements.txt
 ## The medusa.py
 
 If everything goes as expected you can run medusa in one of the following ways:
-1. Chmod the /medusa/medusa shell script to executable and run it (you can also add it in your path, so it can run from anywhere)
-2. Run the medusa python script $python3 /medusa/medusa.py 
+1. Chmod the /medusa/medusa shell script to executable and run it (you can also add it in your path, so it can run from anywhere):
+`./medusa`
+2. Run the medusa python script 
+`$python3 /medusa/medusa.py`
 
-In case you are using a recipe, you can add the -r option followed by the recipe file (see the sections regarding what is a recipe). 
+In case you are using a recipe, you can add the -r option followed by the recipe file (see the usage sections on how to create and use a recipe). 
 
 ## The mango.py
 
-Mango is the complementary script of medusa that can be used to perform various of operations, starting from wrapping simple adb commands, to more complicated tasks, like patching the debug flag, parsing the manifest, printing the application's possible exposure points and many many more. I'll add a separate section regarding mango, describing everything in detail, but for now, to just run it, use the /medusa/mango shell script or run $python3 mango.py, so as before:
-1. Chmod the /medusa/mango shell script to executable and run it (you can also add it in your path, so it can run from anywhere)
-2. Run the mango python script $python3 /medusa/mango.py 
+Mango is the complementary script of medusa that can be used to perform various of operations, starting from wrapping simple adb commands, to more complicated tasks, like patching the debug flag, parsing the manifest, printing the application's possible exposure points and many many more. To run it, use the /medusa/mango shell script or run $python3 mango.py:
 
-If you are not using mango for first time, you can give as a parameter the db file created from the previous session:
+1. Chmod the /medusa/mango shell script to executable and run it (you can also add it in your path, so it can run from anywhere):`./mango`
+2. Run the mango python script `$python3 /medusa/mango.py` 
 
-$mango mypapps.db 
+If you are not using mango for first time, you can give as a parameter the db file created from the previous session (see usage regarding the db file):
+
+`$mango mypapps.db` 
 
 # Medusa modules
 
