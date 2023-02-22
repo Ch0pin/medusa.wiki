@@ -16,7 +16,7 @@ Logo Credits: https://www.linkedin.com/in/rafael-c-ferreira
 
 Medusa requires a Frida server to run in a rooted mobile device or emulator. Download the Frida server binary for your device's architecture from [here](https://github.com/frida/frida/releases), push it in your device (adb push binary /data/local/tmp), chmod it to executable and you are ready to go. You can find thousands of tutorials on how to do that so I am stoping it here. 
 
-# Installing Medusa
+# Installation
 
 1. Clone the Medusa repo
 
@@ -27,7 +27,9 @@ $git clone https://github.com/Ch0pin/medusa.git
 
 $pip install -r requirements.txt 
 
-## Running medusa
+# Running 
+
+## The medusa.py
 
 If everything goes as expected you can run medusa in one of the following ways:
 1. Chmod the /medusa/medusa shell script to executable and run it (you can also add it in your path, so it can run from anywhere)
@@ -35,7 +37,7 @@ If everything goes as expected you can run medusa in one of the following ways:
 
 In case you are using a recipe, you can add the -r option followed by the recipe file (see the sections regarding what is a recipe). 
 
-## Running mango
+## The mango.py
 
 Mango is the complementary script of medusa that can be used to perform various of operations, starting from wrapping simple adb commands, to more complicated tasks, like patching the debug flag, parsing the manifest, printing the application's possible exposure points and many many more. I'll add a separate section regarding mango, describing everything in detail, but for now, to just run it, use the /medusa/mango shell script or run $python3 mango.py, so as before:
 1. Chmod the /medusa/mango shell script to executable and run it (you can also add it in your path, so it can run from anywhere)
@@ -45,7 +47,7 @@ If you are not using mango for first time, you can give as a parameter the db fi
 
 $mango mypapps.db 
 
-## Medusa modules
+# Medusa modules
 
 Medusa modules are customised Frida scripts that can be combined and run under a Frida session. At the time of writing this wiki, Medusa counts more than 90 modules classified according to their usage in the following categories:
 
