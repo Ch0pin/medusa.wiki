@@ -1,1 +1,1 @@
-Medusa modules are basically customised frida scripts that can be combined and run under a unified one. 
+Medusa modules are customised frida scripts that can be combined and run under a unified one. 
