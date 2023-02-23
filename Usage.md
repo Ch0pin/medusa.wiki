@@ -10,5 +10,43 @@ After this, medusa will display various info, regarding the device but also the 
 
 **Make sure that a frida server is running on this device and you are good to go !**
 
+>**IMPORTANT:** Medusa has an autocomplete functionality in order to indicate the available options. Simply said, you can always press the tab button to see your available options. For example, pressing the tab after the 'show' command, it yields 
+
+![Screenshot 2023-02-23 at 08 37 58](https://user-images.githubusercontent.com/4659186/220858028-12c0725e-4905-400d-bc6e-c70832366d87.png)
+
+> meaning that, after show you can either type: all, categories, mods or snippets
+
+
+## Searching for the right hook
+
+Medusa counts more than 90 modules, which are inactive until you add them to the stashed ones (we will see how). To navigate between these modules and find the right ones to stash, you can you the following commands:
+
+The '**search**' command can be used to search for the module that fit your needs based on a given keyword. For example, to search for HTTP communications related hooks, you can simply type:
+
+![Screenshot 2023-02-23 at 08 44 36](https://user-images.githubusercontent.com/4659186/220859209-b088ca11-3567-43bc-bbb5-3981b144c6b3.png)
+
+The '**show**' command, combined with an options can be used for the following tasks:
+- Show all available modules: `show all`
+                
+Modules are grouped according to their functionality, to see the available groups type:
+
+- Display the available module categories: `show categories`
+- Display the available modules for the selected category `show mods [category]`
+- To list your stashed modules, type: `show mods`
+
+Let's say you found a super useful frida script and you want to save it, so you can use it later. You can add it under the /medusa/snippets directory and later import it using the import command:
+
+![Screenshot 2023-02-23 at 09 07 05](https://user-images.githubusercontent.com/4659186/220863706-f7bcaa85-7792-476d-9529-7b28a107f62f.png)
+
+While using medusa, to list those scripts, simply type: `show snippets`
+
+## Getting info for a hook
+
+Use the `info [module-name]` command to get details about a hook and its functionality:
+
+![Screenshot 2023-02-23 at 09 32 19](https://user-images.githubusercontent.com/4659186/220869211-2ea42d7d-2fa7-4e61-a324-54a3768d3c4b.png)
+
+ 
+
 
 # Mango (mango.py)
