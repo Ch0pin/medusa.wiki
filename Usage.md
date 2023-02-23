@@ -16,8 +16,29 @@ After this, medusa will display various info, regarding the device but also the 
 
 > meaning that, after show you can either type: all, categories, mods or snippets
 
+## Quick guide
 
-## Searching for the right hook
+### Searching for modules
+
+***
+
+Use the `show` command, followed one of the following options:
+
+ * **all** to _Display all available modules_
+ * **mods** to _Display stashed modules_
+ * **categories** to _Display the available module categories_
+ * **mods [category]** to _Display the available modules for the selected category_
+
+***
+
+Use the `info [module name]`to get help about a specific module 
+
+***
+
+
+
+
+## Searching for the right module
 
 Medusa counts more than 90 modules, which are inactive until you add them to the stashed ones (we will see how). To navigate between these modules and find the right ones to stash, you can you the following commands:
 
@@ -40,7 +61,7 @@ Let's say you found a super useful frida script and you want to save it, so you 
 
 While using medusa, to list those scripts, simply type: `show snippets`
 
-## Getting info for a hook
+## Getting info for a module
 
 Use the `info [module-name]` command to get details about a hook and its functionality:
 
