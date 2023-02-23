@@ -8,7 +8,7 @@ After this, medusa will display various info, regarding the device but also the 
 
 ![Screenshot 2023-02-23 at 08 28 43](https://user-images.githubusercontent.com/4659186/220856259-399b2019-80c3-4d11-be53-714a2a88772e.png)
 
-Make sure that a frida server is running on this device and you are good to go !
+**Make sure that a frida server is running on this device and you are good to go !**
 
 
 # Mango (mango.py)
