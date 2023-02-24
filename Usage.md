@@ -35,7 +35,26 @@ Use the `info [module name]`to get help about a specific module
 
 ***
 
+### Stashing modules
 
+ * Use the `use [module name]`to add a module to the stashed ones:
+
+````
+medusa> use http_communications/multiple_unpinner
+
+````
+ * Use the `rem [module name]`to remove a module to the stashed ones
+
+````
+medusa> rem http_communications/multiple_unpinner
+````
+ * Use the `reset` to empty the list of stashed modules and clear the unified script
+
+ * Use the `swap` to change the compilation order of the stashed modules:
+
+````
+medusa> swap [index 1] [index 2]
+````
 
 
 ## Searching for the right module
