@@ -67,7 +67,23 @@ Use the `info [module-name]` command to get details about a hook and its functio
 
 ![Screenshot 2023-02-23 at 09 32 19](https://user-images.githubusercontent.com/4659186/220869211-2ea42d7d-2fa7-4e61-a324-54a3768d3c4b.png)
 
- 
+## Stashing modules
+
+To use the modules you first have to stash them, meaning that first you have to add them in a list of modules which later are going to be unified to a single script and run under a frida session. 
+
+To stash a module simply type: `use` followed by the module name. Here are some tips regarding this command:
+1. Pressing tab after the `use` command will list all the available modules 
+2. Typing the initial letters of a module followed by a tab after the `use` command will list all the modules starting with those letters:
+
+![Screenshot 2023-02-24 at 08 19 55](https://user-images.githubusercontent.com/4659186/221128137-fbad0162-3c33-4f5a-91b1-6bf0a1671163.png)
+
+3. Typing `use` followed by the initial letters of a module category will add all the modules of this category:
+
+![Screenshot 2023-02-24 at 08 21 42](https://user-images.githubusercontent.com/4659186/221128502-ea4570f0-28f7-4676-948c-31b20579818c.png)
+
+
+
+
 
 
 # Mango (mango.py)
