@@ -83,8 +83,11 @@ To stash a module simply type: `use` followed by the module name. Here are some 
 
 To un-stash a module, simply type `rem` followed by the module name. Furthermore, the same options with the `use` can be used (tab, initial letters etc.)
 
+You can empty the stashed modules by typing `reset`. Keep in mind that this will also reset the unified script !
 
+Some modules have to be stashed before others. For example the SSL unpinning modules have to be stashed always firsts. For this reason you can use `swap` to change the order of your stashed modules:
 
+![Screenshot 2023-02-24 at 08 30 32](https://user-images.githubusercontent.com/4659186/221130251-1187951d-530e-4b93-8e7d-94f36d49d12b.png)
 
 
 
