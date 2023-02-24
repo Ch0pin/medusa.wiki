@@ -81,6 +81,8 @@ To stash a module simply type: `use` followed by the module name. Here are some 
 
 ![Screenshot 2023-02-24 at 08 21 42](https://user-images.githubusercontent.com/4659186/221128502-ea4570f0-28f7-4676-948c-31b20579818c.png)
 
+To un-stash a module, simply type `rem` followed by the module name. Furthermore, the same options with the `use` can be used (tab, initial letters etc.)
+
 
 
 
