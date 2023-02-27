@@ -12,5 +12,6 @@ Medusa Wiki
   * [Searching for the right module](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#searching-for-the-right-module)
   * [Getting info for a module](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#getting-info-for-a-module)
   * [Stashing modules](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#stashing-modules-1)
+  * [Compiling] (https://github.com/Ch0pin/medusa/wiki/Basic-Usage#compiling)
 
 * [Mango (mango.py)](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#mango-mangopy)
