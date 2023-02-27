@@ -9,3 +9,43 @@ Quick start and use cases:
 - https://www.youtube.com/watch?v=4hpjRuNJNDw&t=16s (credits [@ByteTheories](https://www.youtube.com/@ByteTheories))
 - https://www.youtube.com/watch?v=kUqucdkVtSU&t=256s (credits [@ByteTheories](https://www.youtube.com/@ByteTheories))
 - https://www.youtube.com/watch?v=D2-jREzCE9k (credits [@cryptax](https://twitter.com/cryptax))
+
+## Quick start guide (medusa)
+
+### Searching for modules
+
+***
+
+Use the `show` command, followed one of the following options:
+
+ * **all** to _Display all available modules_
+ * **mods** to _Display stashed modules_
+ * **categories** to _Display the available module categories_
+ * **mods [category]** to _Display the available modules for the selected category_
+
+***
+
+Use the `info [module name]`to get help about a specific module 
+
+***
+
+### Stashing modules
+
+ * Use the `use [module name]`to add a module to the stashed ones:
+
+````
+medusa> use http_communications/multiple_unpinner
+
+````
+ * Use the `rem [module name]`to remove a module to the stashed ones
+
+````
+medusa> rem http_communications/multiple_unpinner
+````
+ * Use the `reset` to empty the list of stashed modules and clear the unified script
+
+ * Use the `swap` to change the compilation order of the stashed modules:
+
+````
+medusa> swap [index 1] [index 2]
+````
