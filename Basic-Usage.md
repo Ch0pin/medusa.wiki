@@ -67,6 +67,20 @@ Some modules have to be stashed before others. For example the SSL unpinning mod
 
 ![Screenshot 2023-02-24 at 08 30 32](https://user-images.githubusercontent.com/4659186/221130251-1187951d-530e-4b93-8e7d-94f36d49d12b.png)
 
+## Compiling
+
+### Simple compile
+
+After stashing your modules, the next step is to compile them to a single script. This script is called `agent.js` and you can find it under the medusa/ directory, although most of the times you won't have to deal with it. That being said, in order to compile your script, simply type `compile`. 
+
+### Adding delay
+
+Sometimes you might need to add delay on loading your script (e.g. it may take time for libraries to be loaded so Frida won't be able to find them). To do so you can type: `compile -t X` where X is the delay time in miliseconds. 
+
+
+
+
+
 
 
 # Mango (mango.py)
