@@ -29,7 +29,7 @@ Use the `info [module name]`to get help about a specific module
 
 ***
 
-### Stashing modules
+### Stashing / Un-stashing 
 
  * Use the `use [module name]`to add a module to the stashed ones:
 
