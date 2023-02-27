@@ -58,7 +58,7 @@ medusa> swap [index 1] [index 2]
 medusa> compile
 
 ````
- * Use the `compile -t X` to add a loading delay:
+ * Use the `compile -t X` (X is the delay value in milliseconds) to add a loading delay:
 
 ````
 medusa> compile -t 1000
