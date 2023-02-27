@@ -49,3 +49,18 @@ medusa> rem http_communications/multiple_unpinner
 ````
 medusa> swap [index 1] [index 2]
 ````
+
+### Compilation 
+
+ * Use the `compile` to compile your stashed modules to a unified one:
+
+````
+medusa> compile
+
+````
+ * Use the `compile -t X` to add a loading delay:
+
+````
+medusa> compile -t 1000
+
+````
