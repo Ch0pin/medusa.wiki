@@ -16,47 +16,6 @@ After this, medusa will display various info, regarding the device but also the 
 
 > meaning that, after show you can either type: all, categories, mods or snippets
 
-## Quick guide
-
-### Searching for modules
-
-***
-
-Use the `show` command, followed one of the following options:
-
- * **all** to _Display all available modules_
- * **mods** to _Display stashed modules_
- * **categories** to _Display the available module categories_
- * **mods [category]** to _Display the available modules for the selected category_
-
-***
-
-Use the `info [module name]`to get help about a specific module 
-
-***
-
-### Stashing modules
-
- * Use the `use [module name]`to add a module to the stashed ones:
-
-````
-medusa> use http_communications/multiple_unpinner
-
-````
- * Use the `rem [module name]`to remove a module to the stashed ones
-
-````
-medusa> rem http_communications/multiple_unpinner
-````
- * Use the `reset` to empty the list of stashed modules and clear the unified script
-
- * Use the `swap` to change the compilation order of the stashed modules:
-
-````
-medusa> swap [index 1] [index 2]
-````
-
-
 ## Searching for the right module
 
 Medusa counts more than 90 modules, which are inactive until you add them to the stashed ones (we will see how). To navigate between these modules and find the right ones to stash, you can you the following commands:
