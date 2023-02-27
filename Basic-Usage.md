@@ -39,7 +39,7 @@ Let's say you found a super useful frida script and you want to save it, so you 
 
 While using medusa, to list those scripts, simply type: `show snippets`
 
-## Getting info for a module
+## Getting info about a module
 
 Use the `info [module-name]` command to get details about a hook and its functionality:
 
