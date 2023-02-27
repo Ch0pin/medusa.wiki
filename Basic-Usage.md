@@ -78,9 +78,4 @@ After stashing your modules, the next step is to compile them to a single script
 Sometimes you might need to add delay on loading your script (e.g. it may take time for libraries to be loaded so Frida won't be able to find them). To do so you can type: `compile -t X` where X is the delay time in miliseconds. 
 
 
-
-
-
-
-
 # Mango (mango.py)
