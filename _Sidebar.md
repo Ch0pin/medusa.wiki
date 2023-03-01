@@ -1,7 +1,6 @@
 Medusa Wiki
 
 [Quick Guide](https://github.com/Ch0pin/medusa/wiki)
-
 [Introduction](https://github.com/Ch0pin/medusa/wiki/Introduction)
 
 * [Installation](https://github.com/Ch0pin/medusa/wiki/Introduction#installation)
