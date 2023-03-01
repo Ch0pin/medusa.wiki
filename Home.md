@@ -73,6 +73,12 @@ medusa> run -f com.foo.bar
 * Use the `run [package name]` to attach to an application.
 
 #### In session menu
+
+`[in-session] |c:clear |e:exit |r:reload |
+| rs:reset scratchpad |i:info |t:trace  |?:help |:`
+
+While 'in session' you can use one of the following commands:
+
 ```
     'c'  (c)lear the sreen
     'e'  (e)xit the session
