@@ -77,5 +77,35 @@ After stashing your modules, the next step is to compile them to a single script
 
 Sometimes you might need to add delay on loading your script (e.g. it may take time for libraries to be loaded so Frida won't be able to find them). To do so you can type: `compile -t X` where X is the delay time in milliseconds. 
 
+## Starting a session
+
+After you have selected, stashed and compiled your modules in to a unified script, the next step is to run the application. There are two main ways of doing that:
+- Start or restart the app and attach to it, with: `run -f [package - name]` or `run -n [package - number]`
+- Attach to the application while it is running, with `run [package-name]`
+
+Regarding the first, you can simply type `run -f` followed by a tab, to get the installed packages. Alternatively, to start a session using a package number, type `list` and get the index number that corresponds to the app that you want to run from the output:
+
+![Screenshot 2023-03-01 at 07 21 41](https://user-images.githubusercontent.com/4659186/222070959-5000ab8f-9ba3-4ad4-914f-9c1cb9715254.png)
+
+![Screenshot 2023-03-01 at 07 22 37](https://user-images.githubusercontent.com/4659186/222071140-8487426c-21ff-47ad-a8a8-3c31b3f57cf2.png)
+
+![Screenshot 2023-03-01 at 07 23 25](https://user-images.githubusercontent.com/4659186/222071310-7c37593e-9bbe-45c4-9af5-bae60403e8b9.png)
+
+
+Regarding the second option, you can use the `run` followed by a tab in order to get the available packages and attach to the one you are interested about. 
+
+### In-Session menu
+
+When a session starts Medusa prints various info regarding the Frida server (that runs in the device) and the running application: 
+
+![Screenshot 2023-03-01 at 07 26 59](https://user-images.githubusercontent.com/4659186/222071987-54e8ad19-7666-4108-bcc8-f7bd0f6962f0.png)
+
+While in session, you have the following set of commands available:
+
+![Screenshot 2023-03-01 at 07 38 08](https://user-images.githubusercontent.com/4659186/222074399-a0dc29e0-19fe-43a6-a4a9-953cf47be55f.png)
+
+As it is depicted above, the in-session commands are pretty much self-explanatory. Regarding the `(t)race` and `(r)e(s)et`, they can be used to modify the scratchpad script on the fly (refer to the *scratchpad* section to get info about this module). 
 
 # Mango (mango.py)
+
+
