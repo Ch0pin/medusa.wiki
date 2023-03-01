@@ -71,7 +71,7 @@ medusa> run -f com.foo.bar
 ````
 * Use the `run [package name]` to attach to an application.
 
-#### In session menu:
+#### In session menu
 ```
     'c'  (c)lear the sreen
     'e'  (e)xit the session
