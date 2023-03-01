@@ -35,7 +35,6 @@ Use the `info [module name]`to get help about a specific module
 
 ````
 medusa> use http_communications/multiple_unpinner
-
 ````
  * Use the `rem [module name]`to remove a module to the stashed ones
 
@@ -49,18 +48,40 @@ medusa> rem http_communications/multiple_unpinner
 ````
 medusa> swap [index 1] [index 2]
 ````
-
+***
 ### Compilation 
 
  * Use the `compile` to compile your stashed modules to a unified one:
 
 ````
 medusa> compile
-
 ````
  * Use the `compile -t X` (X is the delay value in milliseconds) to add a loading delay:
 
 ````
 medusa> compile -t 1000
+````
+***
+### Starting a session
+
+* Use the `run -f [package name]` or to `run -n [package number]` to start or restart an application and attach to it (you can use the `list` command to get the package number).
 
 ````
+medusa> run -f com.foo.bar
+````
+* Use the `run [package name]` to attach to an application.
+
+#### In session menu:
+```
+    'c'  (c)lear the sreen
+    'e'  (e)xit the session
+    'r'  (r)eload the script in case it changed
+    'rs' (r)e(s)et the scratchpad
+    'i'  print (i)nformation about the application
+    't'  (t)race a function and print the stack trace (e.g. t com.foo.bar.func)
+    '?'  print this help message
+```
+***
+
+ 
+
