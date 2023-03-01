@@ -13,5 +13,6 @@ Medusa Wiki
   * [Getting info about a module](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#getting-info-for-a-module)
   * [Stashing / un-stashing](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#stashing-modules)
   * [Compiling](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#compiling)
+  * [Starting a session](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#starting-a-session)
 
 * [Mango (mango.py)](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#mango-mangopy)
