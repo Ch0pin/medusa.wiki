@@ -134,6 +134,20 @@ While most of the options are self-explanatory, the **backtrace** will print the
 
 - `hook -r` Resets the current hooks and clears the scratchpad. 
 
+To further edit the scratchpad you can use the `pad` command which will open for edit it using vim:
+
+![Screenshot 2023-03-02 at 07 48 56](https://user-images.githubusercontent.com/4659186/222364630-30b6d58d-6729-4e44-9174-1e283e98d7cf.png)
+
+The scratchpad can also be modified during a session, using the in-session menu's (t)race and (r)e(s)et options:
+
+![Screenshot 2023-03-02 at 07 57 30](https://user-images.githubusercontent.com/4659186/222366549-66294eb4-c6c8-418d-b401-08babee6be1f.png)
+
+![Screenshot 2023-03-02 at 07 58 10](https://user-images.githubusercontent.com/4659186/222366735-2a5be281-1647-4d9b-b7b3-b6583405987b.png)
+
+
+
+
+
 
 # Mango (mango.py)
 
