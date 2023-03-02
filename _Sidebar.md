@@ -19,4 +19,3 @@ Medusa Wiki
   * [Hooking beyond the modules](https://github.com/Ch0pin/medusa/wiki/Medusa#hooking-beyond-the-modules)
   * [Importing Frida scripts](https://github.com/Ch0pin/medusa/wiki/Medusa#importing-frida-scripts)
 
-* [Mango (mango.py)](https://github.com/Ch0pin/medusa/wiki/Medusa#mango-mangopy)
