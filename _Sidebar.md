@@ -17,5 +17,6 @@ Medusa Wiki
   * [Compiling](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#compiling)
   * [Starting a session](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#starting-a-session)
   * [Hooking beyond the modules](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#hooking-beyond-the-modules)
+  * [Importing Frida scripts](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#importing-frida-scripts)
 
 * [Mango (mango.py)](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#mango-mangopy)
