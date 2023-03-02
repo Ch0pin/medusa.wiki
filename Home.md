@@ -11,9 +11,13 @@ Quick start and use cases:
 ## Quick start guide (medusa)
 
 ### Summary
-![Screenshot 2023-03-01 at 08 23 08](https://user-images.githubusercontent.com/4659186/222083956-67196842-e75b-42f6-a44f-56ffba424ea7.png)
+<img width="814" alt="Medusa Options" src="https://user-images.githubusercontent.com/4659186/222375463-0a115e51-5b3f-4b6c-8560-a7b4c69e34b2.png">
+
+
+
 
 ### Searching for modules
+
 
 ***
 
