@@ -106,6 +106,20 @@ While in session, you have the following set of commands available:
 
 As it is depicted above, the in-session commands are pretty much self-explanatory. Regarding the `(t)race` and `(r)e(s)et`, they can be used to modify the scratchpad script on the fly (refer to the *scratchpad* section to get info about this module). 
 
+## Hooking beyond the modules
+
+Each module intercepts a subset of Android APIs related to a specific functionality. For example the webviews/hook_webviews intercepts calls related to the Webview class, the intents/* to Intent and so on. To cover the gap of intercepting methods that belong to the app itself, Medusa provides a special module which is called **scratchpad**. That being said, it is possible to intercept Java or Native calls with a single command by using the `hook` command and its options. 
+
+### The scratchpad
+
+The scratchpad can be stashed/un-stashed similarly to any module using the `use scratchpad` and `rem scratchpad` respectively. It is also added by default in case you issue a `hook` or `pad` command. The available options regarding this module are the following:
+
+- `hook -a [class_name]` Example: `hook -a com.dropbox.android.activity.d`. This option will add "hooks" to all the methods of the com.dropbox.android.activity.d and when a method will be invoked Medusa will log (if possible) its arguments and the value that it returns:    
+
+<img width="608" alt="Screenshot 2023-03-02 at 07 19 35" src="https://user-images.githubusercontent.com/4659186/222358304-a74558e8-9485-4d75-9e31-9bae846353b7.png">
+
+
+
 # Mango (mango.py)
 
 
