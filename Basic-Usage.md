@@ -118,6 +118,21 @@ The scratchpad can be stashed/un-stashed similarly to any module using the `use 
 
 <img width="608" alt="Screenshot 2023-03-02 at 07 19 35" src="https://user-images.githubusercontent.com/4659186/222358304-a74558e8-9485-4d75-9e31-9bae846353b7.png">
 
+- `hook -f` This option can be used to intercept a single class method (including the constructor) and log its arguments, the returned value but also a stack trace of the methods that lead to this call. You can hook as many methods as you wish by entering a submenu and providing the requested information:
+
+![Screenshot 2023-03-02 at 07 27 30](https://user-images.githubusercontent.com/4659186/222359928-752d7abe-fa0e-4548-849d-9d23c1bf1468.png)
+
+When one of the method gets called the output will be as follows:
+
+![Screenshot 2023-03-02 at 07 33 44](https://user-images.githubusercontent.com/4659186/222361450-1105b8bd-390c-4850-bd4f-4f7528e8e04f.png)
+
+- `hook -n` This option can be used to intercept a single native method by giving its name or offset:
+
+![Screenshot 2023-03-02 at 07 38 03](https://user-images.githubusercontent.com/4659186/222362251-ce10b5b0-7ac9-4d23-8ed4-d114bb5998a9.png)
+
+While most of the options are self-explanatory, the **backtrace** will print the call stack to the intercepted method, the 'memory read' will try to dump the method's arguments and returned values using a buffer size which is given in the subsequent input. 
+
+- `hook -r` Resets the current hooks and clears the scratchpad. 
 
 
 # Mango (mango.py)
