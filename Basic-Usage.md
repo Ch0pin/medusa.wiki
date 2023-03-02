@@ -154,7 +154,7 @@ You can save your favourite Frida scripts under the medusa/snippets directory an
 2. Save it as /medusa/snippets/example.js 
 3. Use the `import example` to add it to the scratchpad 
 
-You can view the currently saved scripts by issuing the command `snippet` followed by a tab and then `snippet [snippet_name]` to view the script:
+You can view the currently saved scripts by issuing the command `snippet` followed by a tab and then `snippet [snippet_name]` to view the script's code:
 
 ![Screenshot 2023-03-02 at 08 15 10](https://user-images.githubusercontent.com/4659186/222370303-1ce5167c-4d6f-4f61-b815-b07c6da59b80.png)
 
