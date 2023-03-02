@@ -162,7 +162,3 @@ You can view the currently saved scripts by issuing the command `snippet` follow
 
 
 
-
-# Mango (mango.py)
-
-
