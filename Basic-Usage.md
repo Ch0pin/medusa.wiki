@@ -144,7 +144,7 @@ The scratchpad can also be modified during a session, using the in-session menu'
 
 ![Screenshot 2023-03-02 at 07 58 10](https://user-images.githubusercontent.com/4659186/222366735-2a5be281-1647-4d9b-b7b3-b6583405987b.png)
 
-### Importing Frida Scripts
+## Importing Frida Scripts
 
 You can save your favourite Frida scripts under the medusa/snippets directory and import them to the scratchpad using the `import` command. For example, assuming that you want to import the example.js script, then:
 1. Remove the `Java.perform(function() { }` keeping only the part highlighted below:
