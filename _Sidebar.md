@@ -8,9 +8,9 @@ Medusa Wiki
 * [Running](https://github.com/Ch0pin/medusa/wiki/Introduction#running)
 * [Medusa modules](https://github.com/Ch0pin/medusa/wiki/Introduction#medusa-modules)
 
-[Basic Usage](https://github.com/Ch0pin/medusa/wiki/Basic-Usage)
+[Medusa](https://github.com/Ch0pin/medusa/wiki/Basic-Usage)
 
-* [Medusa (medusa.py)](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#medusa-medusapy)
+* [Basic Usage (medusa.py)](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#medusa-medusapy)
   * [Searching for the right module](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#searching-for-the-right-module)
   * [Getting info about a module](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#getting-info-for-a-module)
   * [Stashing / un-stashing](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#stashing-modules)
