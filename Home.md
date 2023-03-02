@@ -11,13 +11,11 @@ Quick start and use cases:
 ## Quick start guide (medusa)
 
 ### Summary
-<img width="814" alt="Medusa Options" src="https://user-images.githubusercontent.com/4659186/222375463-0a115e51-5b3f-4b6c-8560-a7b4c69e34b2.png">
 
-
+<img width="817" alt="Screenshot 2023-03-02 at 08 54 02" src="https://user-images.githubusercontent.com/4659186/222379403-158753ea-e605-43a0-b8d2-b86005a23194.png">
 
 
 ### Searching for modules
-
 
 ***
 
@@ -94,5 +92,44 @@ While 'in session' you can use one of the following commands:
 ```
 ***
 
- 
+### Hooking beyond the modules
+
+* Use the `hook` command followed by one of the options bellow to intercept methods which are not present in the currently available modules:
+
+`-a [class name]` : Set hooks for all the methods of the given class. Example: 
+````
+medusa> hook -a com.foo.bar.className
+````
+`-f ` : Set hooks for a single method. Example
+
+````
+medusa> hook -f 
+
+Enter the full name of the method(s) class: com.foo.bar
+Enter a method name (CTRL+C to Exit): fooMethod
+Enable backtrace? (y/N) y
+[+] Method: fooMethod hook added !
+Enter a method name (CTRL+C to Exit): 
+````
+_Same result can be achieved with the jtrace command: `medusa> jtrace full_path_to_method`_
+
+`-n` : Set hooks for a native method. Example
+```
+medusa> hook -n
+Library name (e.g.: libnative.so): libfoo.so
+Imported or exported function? (i/e) e
+Function name or offset (e.g.: 0x1234): 0x1234
+Number of function arguments (0 to disable trace): 3
+Enable backtrace? (y/N) y
+Enable memory read? (y/N) y
+Read Buffer size (0-1024): 128
+Module scratchpad already added !
+
+```
+
+`-r`: Reset the hooks set so far
+
+* Use the `pad` command to edit the scratchpad 
+
+
 
