@@ -12,7 +12,7 @@ Medusa Wiki
 
 * [Basic Usage (medusa.py)](https://github.com/Ch0pin/medusa/wiki/Medusa#basic-usage-medusapy)
   * [Searching for the right module](https://github.com/Ch0pin/medusa/wiki/Medusa#searching-for-the-right-module)
-  * [Getting info about a module](https://github.com/Ch0pin/medusa/wiki/Medusa#getting-info-for-a-module)
+  * [Getting info about a module](https://github.com/Ch0pin/medusa/wiki/Medusa#getting-info-about-a-module)
   * [Stashing / un-stashing](https://github.com/Ch0pin/medusa/wiki/Medusa#stashing-modules)
   * [Compiling](https://github.com/Ch0pin/medusa/wiki/Medusa#compiling)
   * [Starting a session](https://github.com/Ch0pin/medusa/wiki/Medusa#starting-a-session)
