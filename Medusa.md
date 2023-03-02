@@ -1,4 +1,4 @@
-# Medusa (medusa.py)
+# Basic Usage (medusa.py)
 
 When running medusa, the first step is to select the device that you are going to use during your review. For this reason, medusa will display the currently detected devices and prompt you to choose one by entering the corresponding index number:
 
