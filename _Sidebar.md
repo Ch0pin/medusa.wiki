@@ -16,5 +16,6 @@ Medusa Wiki
   * [Stashing / un-stashing](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#stashing-modules)
   * [Compiling](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#compiling)
   * [Starting a session](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#starting-a-session)
+  * [Hooking beyond the modules](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#hooking-beyond-the-modules)
 
 * [Mango (mango.py)](https://github.com/Ch0pin/medusa/wiki/Basic-Usage#mango-mangopy)
