@@ -122,9 +122,11 @@ The scratchpad can be stashed/un-stashed similarly to any module using the `use 
 
 ![Screenshot 2023-03-02 at 07 27 30](https://user-images.githubusercontent.com/4659186/222359928-752d7abe-fa0e-4548-849d-9d23c1bf1468.png)
 
-When one of the method gets called the output will be as follows:
+When one of the hooked methods gets called the output will be as follows:
 
 ![Screenshot 2023-03-02 at 07 33 44](https://user-images.githubusercontent.com/4659186/222361450-1105b8bd-390c-4850-bd4f-4f7528e8e04f.png)
+
+You can also use the `jtrace full_path_to_method` to achieve the same result. Example: `jtrace com.dropbox.android.activity.d.d`
 
 - `hook -n` This option can be used to intercept a single native method by giving its name or offset:
 
