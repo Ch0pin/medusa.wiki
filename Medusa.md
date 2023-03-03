@@ -166,4 +166,20 @@ You can view the currently saved scripts by issuing the command `snippet` follow
 
 ## Working with native libraries 
 
+Medusa provides a wide variety of commands in order to simplify hooking of native methods. You can start by listing the loaded libraries of an application by issuing the `libs` command:
+
+![Screenshot 2023-03-03 at 08 11 19](https://user-images.githubusercontent.com/4659186/222666761-3bd4156c-481a-4677-9e94-01ef15de05a4.png)
+
+You can use the `-a` to list (a)ll the loaded native libraries, `-s` for the (s)ystem related ones and `-j` to list the application's native libraries.
+
+The `--attach` option (which is usually better) will use an already running instance of the app and attach to it in order to list the libraries. 
+
+The next step is to enumerate the application's exported methods. Use the `enumerate [package name] [libname] <--attach>` to do that:
+
+
+![Screenshot 2023-03-03 at 08 25 02](https://user-images.githubusercontent.com/4659186/222669582-f8b9bd0d-3cc7-449b-a51e-933c4b19a6b6.png)
+
+You can now hook any of these methods using the `hook -n` command as it was explained above. 
+
+
 
