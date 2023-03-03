@@ -159,7 +159,7 @@ You can read/write/search/dump the application's memory by using the `memops` or
 
 > In both cases the application must already be running !
 
-Example:
+- memops example:
 
 ````
 medusa> memops package_name libname.so
@@ -168,9 +168,20 @@ If the attachment is successful, medusa will start a session where you have the 
 
 `|(E)xit |r@offset |w@offset |⏎ |scan |(h)elp| dump|:`
 
+>To get more details about the functionality of each option, please refer to the **Basic Usage** section 
 
+- memmap example:
 
+````
+medusa> memmap package_name 
+````
+Then choose a memory region from the submenu.
 
+If the attachment is successful, medusa will start a session where you have the following options:
+
+`|(E)xit |r@offset |dump |:``
+
+>To get more details about the functionality of each option, please refer to the **Basic Usage** section 
 
 
 
