@@ -18,4 +18,4 @@ Medusa Wiki
   * [Starting a session](https://github.com/Ch0pin/medusa/wiki/Medusa#starting-a-session)
   * [Hooking beyond the modules](https://github.com/Ch0pin/medusa/wiki/Medusa#hooking-beyond-the-modules)
   * [Importing Frida scripts](https://github.com/Ch0pin/medusa/wiki/Medusa#importing-frida-scripts)
-
+  * [Working with native libraries](https://github.com/Ch0pin/medusa/wiki/Medusa#working-with-native-libraries)
