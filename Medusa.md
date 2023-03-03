@@ -67,7 +67,9 @@ Some modules have to be stashed before others. For example the SSL unpinning mod
 
 ![Screenshot 2023-02-24 at 08 30 32](https://user-images.githubusercontent.com/4659186/221130251-1187951d-530e-4b93-8e7d-94f36d49d12b.png)
 
-Finally, you can stash modules which have not been loaded from the standard modules directory using the `add [full-path-to-module]`command.
+Finally, you can stash modules which have not been loaded from the standard modules directory using the following command 
+
+`add [full-path-to-module]`
 
 ## Compiling
 
