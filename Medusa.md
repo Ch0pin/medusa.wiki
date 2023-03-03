@@ -181,5 +181,10 @@ The next step is to enumerate the application's exported methods. Use the `enume
 
 You can now hook any of these methods using the `hook -n` command as it was explained above. 
 
+Finally, you can force the application to load a native library by using the `load package_name /full/path/to/library.so`
+
+## Working with the application's memory
+
+ 
 
 
