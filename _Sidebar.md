@@ -19,3 +19,5 @@ Medusa Wiki
   * [Hooking beyond the modules](https://github.com/Ch0pin/medusa/wiki/Medusa#hooking-beyond-the-modules)
   * [Importing Frida scripts](https://github.com/Ch0pin/medusa/wiki/Medusa#importing-frida-scripts)
   * [Working with native libraries](https://github.com/Ch0pin/medusa/wiki/Medusa#working-with-native-libraries)
+  * [Working with the application's memory](https://github.com/Ch0pin/medusa/wiki/Medusa#working-with-the-applications-memory)
+
