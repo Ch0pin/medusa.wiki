@@ -209,8 +209,10 @@ By the time that Medusa will be successfully attached to the app you can use the
 
 ### Running memmap
 
+Similarly to memops, **memmap** can be used to explore the application's memory without "depending" on a specific module. That being said, first make sure that the android application is running and then type `memmap package_name`. Finally, choose a memory region from the presented submenu: 
 
+![Screenshot 2023-03-03 at 09 15 36](https://user-images.githubusercontent.com/4659186/222680735-5af5fd37-3eee-462c-9d64-e6ec6c72d33c.png)
 
+After selecting a memory region, the process is similar to memops:
 
-
-
+![Screenshot 2023-03-03 at 09 18 33](https://user-images.githubusercontent.com/4659186/222681442-f3a047c1-72cb-45e4-8dba-da64c3cacbe5.png)
