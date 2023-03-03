@@ -164,5 +164,6 @@ You can view the currently saved scripts by issuing the command `snippet` follow
 
 ![Screenshot 2023-03-02 at 08 15 10](https://user-images.githubusercontent.com/4659186/222370303-1ce5167c-4d6f-4f61-b815-b07c6da59b80.png)
 
+## Working with native libraries 
 
 
