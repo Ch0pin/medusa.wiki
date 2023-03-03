@@ -179,7 +179,7 @@ Then choose a memory region from the submenu.
 
 If the attachment is successful, medusa will start a session where you have the following options:
 
-`|(E)xit |r@offset |dump |:``
+`|(E)xit |r@offset |dump |:`
 
 >To get more details about the functionality of each option, please refer to the **Basic Usage** section 
 
