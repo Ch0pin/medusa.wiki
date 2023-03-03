@@ -202,11 +202,12 @@ By the time that Medusa will be successfully attached to the app you can use the
 
 - Starting with the `r` option, you can use it in order to **read** a memory region given a specific offset. For example, the r@100 will add the 0x64 to the base address of the library and dump a memory region starting from the new address up to 0x128 bytes. You can read continued memory regions by using the r@X (where X is an offset) and then pressing the enter key.
 - The `w` works in a similar way, but it can be used in order to (w)rite instead of reading the content of a memory address. It can be useful to dynamically patch an instruction and modify the code flow. 
+- The `scan` can be used to scan the memory region given a string or byte array
+![Screenshot 2023-03-03 at 09 08 52](https://user-images.githubusercontent.com/4659186/222679222-061ce586-b30b-499f-bd61-a96a6c32d437.png)
+
 - The `dump` command will dump the memory region starting from the base address up to the _base address + module size_. The result will be saved in the local directory as 'libname' followed by the 'dat' extension. 
 
-
-
-
+### Running memmap
 
 
 
