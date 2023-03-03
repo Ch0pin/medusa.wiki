@@ -153,6 +153,25 @@ Example:
 medusa> libs -j com.foo.bar libnative.so --attach
 ````
 
+### Working with the application's memory
+
+You can read/write/search/dump the application's memory by using the `memops` or `memmap` command. The former needs a library name to be attached to, while the later uses memory regions. 
+
+> In both cases the application must already be running !
+
+Example:
+
+````
+medusa> memops package_name libname.so
+````
+If the attachment is successful, medusa will start a session where you have the following options:
+
+`|(E)xit |r@offset |w@offset |⏎ |scan |(h)elp| dump|:`
+
+
+
+
+
 
 
 
