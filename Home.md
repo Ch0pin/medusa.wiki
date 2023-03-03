@@ -14,6 +14,7 @@ Quick start and use cases:
 
 <img width="817" alt="Screenshot 2023-03-02 at 08 54 02" src="https://user-images.githubusercontent.com/4659186/222379403-158753ea-e605-43a0-b8d2-b86005a23194.png">
 <img width="817" alt="Screenshot 2023-03-03 at 08 36 07" src="https://user-images.githubusercontent.com/4659186/222671925-664221d6-f669-4ff1-8155-c2874de2ba50.png">
+<img width="817" alt="Screenshot 2023-03-03 at 09 33 53" src="https://user-images.githubusercontent.com/4659186/222684929-2c98d120-d92a-4b8e-a58f-2aed547a7e83.png">
 
 ### Searching for modules
 
@@ -182,6 +183,7 @@ If the attachment is successful, medusa will start a session where you have the 
 `|(E)xit |r@offset |dump |:`
 
 >To get more details about the functionality of each option, please refer to the **Basic Usage** section 
+
 
 
 
