@@ -216,3 +216,7 @@ Similarly to memops, **memmap** can be used to explore the application's memory 
 After selecting a memory region, the process is similar to memops:
 
 ![Screenshot 2023-03-03 at 09 18 33](https://user-images.githubusercontent.com/4659186/222681442-f3a047c1-72cb-45e4-8dba-da64c3cacbe5.png)
+
+Currently we support only read and dump, but other options will soon be available. 
+
+> Regarding the dump: Medusa will dump the working memory region in chunks and save them under the [current dir]/dump/ folder
