@@ -13,7 +13,7 @@ Quick start and use cases:
 ### Summary
 
 <img width="817" alt="Screenshot 2023-03-02 at 08 54 02" src="https://user-images.githubusercontent.com/4659186/222379403-158753ea-e605-43a0-b8d2-b86005a23194.png">
-
+<img width="817" alt="Screenshot 2023-03-03 at 08 36 07" src="https://user-images.githubusercontent.com/4659186/222671925-664221d6-f669-4ff1-8155-c2874de2ba50.png">
 
 ### Searching for modules
 
@@ -136,6 +136,23 @@ Module scratchpad already added !
 `-r`: Reset the hooks set so far
 
 * Use the `pad` command to edit the scratchpad 
+
+### Working with native libraries
+
+* Use the `libs` command followed by one of the options bellow to list the application's native libraries:
+
+`-a` : List all the application's libraries.
+`-s` : List only the system's libraries.
+`-j` : List only the application's libraries.
+
+Add the `--attach` to attach to an already running instance of the application (usually has better results)
+
+Example:
+
+````
+medusa> libs -j com.foo.bar libnative.so --attach
+````
+
 
 
 
