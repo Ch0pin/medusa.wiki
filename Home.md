@@ -44,6 +44,12 @@ medusa> use http_communications/multiple_unpinner
 ````
 medusa> rem http_communications/multiple_unpinner
 ````
+ * Use the `add [full-path-to-module]`to stash modules saved out of the default directory 
+
+````
+medusa> add /full/path/to/module.med
+````
+
  * Use the `reset` to empty the list of stashed modules and clear the unified script
 
  * Use the `swap` to change the compilation order of the stashed modules:
