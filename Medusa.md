@@ -287,6 +287,8 @@ This command will save the current stashed modules and whatever is in the scratc
 
 >_Tip:_ This option is also useful when you want to deploy your combination of scripts and scratchpad to other users. 
 
+# Advanced Usage
 
+TODO
 
 
