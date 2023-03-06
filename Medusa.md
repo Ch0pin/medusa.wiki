@@ -220,3 +220,38 @@ After selecting a memory region, the process is similar to memops:
 Currently we support only read and dump, but other options will soon be available. 
 
 > Regarding the dump: Medusa will dump the working memory region in chunks and save them under the [current dir]/dump/ folder
+
+## Getting a java class and object snapshot 
+
+You can get details about a Java class of an Android application by running:
+
+`describe_java_class full.path.to.class.name`
+
+This will add code to the scratchpad that will log the details of a class during an active session:
+
+![Logging a class's details](https://user-images.githubusercontent.com/4659186/223047993-027ae080-118b-4d0e-88db-968204824a44.png)
+
+You can get current the value of a Java object's field (assuming that there is an existing instance) by running:
+
+`get package_name full.path.to.class.field`
+
+![Printing the payload value of the MainActivity](https://user-images.githubusercontent.com/4659186/223048741-91259af4-4fa3-46f7-93f0-6d9ea143ab34.png)
+
+
+## Useful utilities 
+
+
+Medusa provides additional commands that can be use automate boring processes. These commands include:
+
+- `c` executes a shell command. Example:
+
+![Screenshot 2023-03-06 at 07 28 05](https://user-images.githubusercontent.com/4659186/223045347-10f99f89-aeda-415a-b5d4-4516c0c3f2b7.png)
+
+- `cc` executes a shell command to the connected device:
+
+![Screenshot 2023-03-06 at 07 29 48](https://user-images.githubusercontent.com/4659186/223045643-6dceeddd-43a9-4712-9d22-26b7b4b1069b.png)
+
+- `clear` clears the screen
+
+
+
