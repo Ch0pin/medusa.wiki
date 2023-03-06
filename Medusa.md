@@ -285,6 +285,7 @@ This command will save the current stashed modules and whatever is in the scratc
 - Starting medusa using the -r option. Example: `./medusa.py -r session-name-file`
 - Using the `reload` command. Example: `reload -r session-name-file`
 
+>_Tip:_ This option is also useful when you want to deploy your combination of scripts and scratchpad to other users. 
 
 
 
