@@ -4,7 +4,7 @@
 
 ## Quick start guide (medusa)
 
-### Summary
+### ↘️ Summary
 
 <img width="817" alt="Screenshot 2023-03-02 at 08 54 02" src="https://user-images.githubusercontent.com/4659186/222379403-158753ea-e605-43a0-b8d2-b86005a23194.png">
 <img width="817" alt="Screenshot 2023-03-03 at 08 36 07" src="https://user-images.githubusercontent.com/4659186/222671925-664221d6-f669-4ff1-8155-c2874de2ba50.png">
@@ -12,7 +12,7 @@
 <img width="817" alt="Screenshot 2023-03-06 at 09 06 34" src="https://user-images.githubusercontent.com/4659186/223065185-cf905ea0-522d-4091-bedb-04bf8f006651.png">
 
 
-### Searching for modules
+### ↘️ Searching for modules
 
 ***
 
@@ -29,7 +29,7 @@ Use the `info [module name]`to get help about a specific module
 
 ***
 
-### Stashing / Un-stashing 
+### ↘️ Stashing / Un-stashing 
 
  * Use the `use [module name]`to add a module to the stashed ones:
 
@@ -55,7 +55,7 @@ medusa> add /full/path/to/module.med
 medusa> swap [index 1] [index 2]
 ````
 ***
-### Compilation 
+### ↘️ Compilation 
 
  * Use the `compile` to compile your stashed modules to a unified one:
 
@@ -68,7 +68,7 @@ medusa> compile
 medusa> compile -t 1000
 ````
 ***
-### Starting a session
+### ↘️ Starting a session
 
 * Use the `run -f [package name]` or to `run -n [package number]` to start or restart an application and attach to it (you can use the `list` command to get the package number).
 
@@ -95,7 +95,7 @@ While 'in session' you can use one of the following commands:
 ```
 ***
 
-### Hooking beyond the modules
+### ↘️ Hooking beyond the modules
 
 * Use the `hook` command followed by one of the options bellow to intercept methods which are not present in the currently available modules:
 
@@ -134,7 +134,7 @@ Module scratchpad already added !
 
 * Use the `pad` command to edit the scratchpad 
 
-### Working with native libraries
+### ↘️ Working with native libraries
 
 * Use the `libs` command followed by one of the options bellow to list the application's native libraries:
 
@@ -150,7 +150,7 @@ Example:
 medusa> libs -j com.foo.bar libnative.so --attach
 ````
 
-### Working with the application's memory
+### ↘️ Working with the application's memory
 
 You can read/write/search/dump the application's memory by using the `memops` or `memmap` command. The former needs a library name to be attached to, while the later uses memory regions. 
 
@@ -180,7 +180,7 @@ If the attachment is successful, medusa will start a session where you have the 
 
 >To get more details about the functionality of each option, please refer to the **Basic Usage** section 
 
-### Getting Class and Object snapshots
+### ↘️ Getting Class and Object snapshots
 
 Use the `describe_java_class` to print a class's details, example:
 
@@ -194,7 +194,7 @@ Use the `get` to print the value of a field of a class, assuming that the class 
 medusa> get package_name full.path.to.class.field  
 ````
 
-### Useful utilities
+### ↘️ Useful utilities
 
 - Run a shell command
 
@@ -271,7 +271,7 @@ medusa> strace package_name
 medusa> type 'text'
 ````
 
-### Saving a session
+### ↘️ Saving a session
 
 - Save the current session
 
@@ -282,5 +282,5 @@ To load back this session use one of the following options:
 
 - `./medusa -r file-name`
 
-- 'medusa> reload -r file-name'
+- `medusa> reload -r file-name`
 
