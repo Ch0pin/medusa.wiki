@@ -15,6 +15,8 @@ Quick start and use cases:
 <img width="817" alt="Screenshot 2023-03-02 at 08 54 02" src="https://user-images.githubusercontent.com/4659186/222379403-158753ea-e605-43a0-b8d2-b86005a23194.png">
 <img width="817" alt="Screenshot 2023-03-03 at 08 36 07" src="https://user-images.githubusercontent.com/4659186/222671925-664221d6-f669-4ff1-8155-c2874de2ba50.png">
 <img width="817" alt="Screenshot 2023-03-03 at 09 33 53" src="https://user-images.githubusercontent.com/4659186/222684929-2c98d120-d92a-4b8e-a58f-2aed547a7e83.png">
+<img width="817" alt="Screenshot 2023-03-06 at 09 06 34" src="https://user-images.githubusercontent.com/4659186/223065185-cf905ea0-522d-4091-bedb-04bf8f006651.png">
+
 
 ### Searching for modules
 
@@ -274,4 +276,17 @@ medusa> strace package_name
 ````
 medusa> type 'text'
 ````
+
+### Saving a session
+
+- Save the current session
+
+````
+medusa> export file-name
+````
+To load back this session use one of the following options:
+
+- `./medusa -r file-name`
+
+- 'medusa> reload -r file-name'
 
