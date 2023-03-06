@@ -10,7 +10,7 @@ Medusa Wiki
 
 [Medusa](https://github.com/Ch0pin/medusa/wiki/Medusa)
 
-* [Basic Usage (medusa.py)](https://github.com/Ch0pin/medusa/wiki/Medusa#basic-usage-medusapy)
+* [Basic Usage](https://github.com/Ch0pin/medusa/wiki/Medusa#basic-usage-medusapy)
   * [Searching for the right module](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-searching-for-the-right-module-%EF%B8%8F)
   * [Getting info about a module](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-getting-info-about-a-module-%EF%B8%8F)
   * [Stashing / un-stashing](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-stashing-modules-%EF%B8%8F)
@@ -23,3 +23,6 @@ Medusa Wiki
   * [Getting Class and Object snapshots](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-getting-a-java-class-and-object-snapshot-%EF%B8%8F)
   * [Useful utilities](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-useful-utilities-%EF%B8%8F)
   * [Saving a session (recipe)](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-saving-a-session-%EF%B8%8F)
+
+* [Advanced Usage](https://github.com/Ch0pin/medusa/wiki/Medusa#advanced-usage)
+
