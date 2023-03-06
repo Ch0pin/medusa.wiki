@@ -276,7 +276,14 @@ Medusa provides additional commands that can be use automate boring processes. T
 
 - `reload [-r recipe_file]` reloads the medusa modules. Use it, when you change a module and you want to instantly reload it. Add the "-r recipe_file" option to load a previous session (see saving a session).  
 
+## Saving a session 
 
+You can save a session by typing `export session-name-file`
+
+This command will save the current stashed modules and whatever is in the scratchpad to a file (given as an argument). This can give you the option to reload the modules and pad when:
+
+- Starting medusa using the -r option. Example: `./medusa.py -r session-name-file`
+- Using the `reload` command. Example: `reload -r session-name-file`
 
 
 
