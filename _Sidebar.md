@@ -22,3 +22,4 @@ Medusa Wiki
   * [Working with the application's memory](https://github.com/Ch0pin/medusa/wiki/Medusa#working-with-the-applications-memory)
   * [Getting Class and Object snapshots](https://github.com/Ch0pin/medusa/wiki/Medusa#getting-a-java-class-and-object-snapshot)
   * [Useful utilities](https://github.com/Ch0pin/medusa/wiki/Medusa#useful-utilities)
+  * [Saving a session (recipe)](https://github.com/Ch0pin/medusa/wiki/Medusa#saving-a-session)
