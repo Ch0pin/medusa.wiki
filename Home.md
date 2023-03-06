@@ -200,7 +200,78 @@ medusa> get package_name full.path.to.class.field
 
 ### Useful utilities
 
+- Run a shell command
 
+````
+medusa> c ls -al  
+````
 
+- Run a shell command to the connected device
 
+````
+medusa> cc ls -al  
+
+````
+- Clear the screen
+
+````
+medusa> clear
+````
+- Open an interactive shell
+
+````
+medusa> clear
+````
+
+***
+
+- Dump the dex files of an app
+
+````
+medusa> dump com.foo.bar
+````
+
+- List the installed packages
+
+````
+medusa> list
+````
+
+- List the paths of a package
+
+````
+medusa> list com.foo.bar path
+````
+
+- Load or reload a device:
+
+````
+medusa> loaddevice
+````
+- Reload the medusa modules. This option is useful in case you made a change to a medusa module. 
+
+````
+medusa> reload
+````
+
+- Load a saved session
+
+````
+medusa> reload -r session-filename
+````
+- Print the current session status
+
+````
+medusa> status
+````
+- Log system calls 
+
+````
+medusa> strace package_name
+````
+- Send text to the device
+
+````
+medusa> type 'text'
+````
 
