@@ -184,6 +184,22 @@ If the attachment is successful, medusa will start a session where you have the 
 
 >To get more details about the functionality of each option, please refer to the **Basic Usage** section 
 
+### Getting Class and Object snapshots
+
+Use the `describe_java_class` to print a class's details, example:
+
+````
+medusa> describe_java_class full.path.to.class.name
+````
+
+Use the `get` to print the value of a field of a class, assuming that the class has been instantiated.
+
+````
+medusa> get package_name full.path.to.class.field  
+````
+
+### Useful utilities
+
 
 
 
