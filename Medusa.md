@@ -240,7 +240,6 @@ You can get current the value of a Java object's field (assuming that there is a
 
 ## Useful utilities 
 
-
 Medusa provides additional commands that can be use automate boring processes. These commands include:
 
 - `c` executes a shell command. Example:
@@ -251,7 +250,35 @@ Medusa provides additional commands that can be use automate boring processes. T
 
 ![Screenshot 2023-03-06 at 07 29 48](https://user-images.githubusercontent.com/4659186/223045643-6dceeddd-43a9-4712-9d22-26b7b4b1069b.png)
 
-- `clear` clears the screen
+- `shell` opens an interactive shell.
+
+- `clear` clears the screen.
+
+- `list` lists the current device's installed packages.
+- `type` sends a word to the android device
+
+![the type command](https://user-images.githubusercontent.com/4659186/223055756-7cbf9396-1f88-402e-9ea5-f8c992cb18ba.png)
+
+***
+
+- `dexload  /device/path/to/dex` forces the android application to load a dex file from a given directory 
+- `dump package_name` dumps the dex files of a given package name
+- `status` prints the loaded device id, libraries, native functions of the last loaded package (assuming that you run the native libraries related commands before). 
+- `strace package_name` pseudo [strace](https://g.co/kgs/JCXjAP) for Android apps 
+- `list` lists the connected device's package names
+- `list package_name path` prints path details of an installed application 
+ 
+![displaying details about an android application's paths](https://user-images.githubusercontent.com/4659186/223056730-dd314bd3-942e-4e9f-823f-5a039606f03b.png)
+
+- `loaddevice` reloads the device (in case the device is gone) or loads another device.
+
+![load device](https://user-images.githubusercontent.com/4659186/223057493-e81ea0e8-632e-4353-8c8d-6456f0511148.png)
+
+- `reload [-r recipe_file]` reloads the medusa modules. Use it, when you change a module and you want to instantly reload it. Add the "-r recipe_file" option to load a previous session (see saving a session).  
+
+
+
+
 
 
 
