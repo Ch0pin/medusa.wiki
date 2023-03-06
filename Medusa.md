@@ -16,7 +16,7 @@ After this, medusa will display various info, regarding the device but also the 
 
 > meaning that, after show you can either type: all, categories, mods or snippets
 
-## Searching for the right module
+## ✳️ Searching for the right module ✳️ 
 
 Medusa counts more than 90 modules, which are inactive until you add them to the stashed ones (we will see how). To navigate between these modules and find the right ones to stash, you can you the following commands:
 
@@ -39,13 +39,13 @@ Let's say you found a super useful frida script and you want to save it, so you 
 
 While using medusa, to list those scripts, simply type: `show snippets`
 
-## Getting info about a module
+## ✳️ Getting info about a module ✳️ 
 
 Use the `info [module-name]` command to get details about a hook and its functionality:
 
 ![Screenshot 2023-02-23 at 09 32 19](https://user-images.githubusercontent.com/4659186/220869211-2ea42d7d-2fa7-4e61-a324-54a3768d3c4b.png)
 
-## Stashing modules
+## ✳️ Stashing modules ✳️ 
 
 To use the modules you first have to stash them, meaning that first you have to add them in a list of modules which later are going to be unified to a single script and run under a frida session. 
 
@@ -71,7 +71,7 @@ Finally, you can stash modules which have not been loaded from the standard modu
 
 `add [full-path-to-module]`
 
-## Compiling
+## ✳️ Compiling ✳️ 
 
 ### Simple compilation
 
@@ -81,7 +81,7 @@ After stashing your modules, the next step is to compile them to a single script
 
 Sometimes you might need to add delay on loading your script (e.g. it may take time for libraries to be loaded so Frida won't be able to find them). To do so you can type: `compile -t X` where X is the delay time in milliseconds. 
 
-## Starting a session
+## ✳️ Starting a session ✳️ 
 
 After you have selected, stashed and compiled your modules in to a unified script, the next step is to run the application. There are two main ways of doing that:
 - Start or restart the app and attach to it, with: `run -f [package - name]` or `run -n [package - number]`
@@ -110,7 +110,7 @@ While in session, you have the following set of commands available:
 
 As it is depicted above, the in-session commands are pretty much self-explanatory. Regarding the `(t)race` and `(r)e(s)et`, they can be used to modify the scratchpad script on the fly (refer to the *scratchpad* section to get info about this module). 
 
-## Hooking beyond the modules
+## ✳️ Hooking beyond the modules ✳️ 
 
 Each module intercepts a subset of Android APIs related to a specific functionality. For example the webviews/hook_webviews intercepts calls related to the Webview class, the intents/* to Intent and so on. To cover the gap of intercepting methods that belong to the app itself, Medusa provides a special module which is called **scratchpad**. That being said, it is possible to intercept Java or Native calls with a single command by using the `hook` command and its options. 
 
@@ -150,7 +150,7 @@ The scratchpad can also be modified during a session, using the in-session menu'
 
 ![Screenshot 2023-03-02 at 07 58 10](https://user-images.githubusercontent.com/4659186/222366735-2a5be281-1647-4d9b-b7b3-b6583405987b.png)
 
-## Importing Frida Scripts
+## ✳️ Importing Frida Scripts ✳️ 
 
 You can save your favourite Frida scripts under the medusa/snippets directory and import them to the scratchpad using the `import` command. For example, assuming that you want to import the example.js script, then:
 1. Remove the `Java.perform(function() { }` keeping only the part highlighted below:
@@ -164,7 +164,7 @@ You can view the currently saved scripts by issuing the command `snippet` follow
 
 ![Screenshot 2023-03-02 at 08 15 10](https://user-images.githubusercontent.com/4659186/222370303-1ce5167c-4d6f-4f61-b815-b07c6da59b80.png)
 
-## Working with native libraries 
+## ✳️ Working with native libraries ✳️  
 
 Medusa provides a wide variety of commands in order to simplify hooking of native methods. You can start by listing the loaded libraries of an application by issuing the `libs` command:
 
@@ -183,7 +183,7 @@ You can now hook any of these methods using the `hook -n` command as it was expl
 
 Finally, you can force the application to load a native library by using the `load package_name /full/path/to/library.so`
 
-## Working with the application's memory
+## ✳️ Working with the application's memory ✳️ 
 
 You can view, search, write or dump the application's memory using the `memops` or `memmap` command. The former needs a library to be attached  to while the later is more flexible as it can be used to view or dump any memory region of the app. 
 
@@ -221,7 +221,7 @@ Currently we support only read and dump, but other options will soon be availabl
 
 > Regarding the dump: Medusa will dump the working memory region in chunks and save them under the [current dir]/dump/ folder
 
-## Getting a java class and object snapshot 
+## ✳️ Getting a java class and object snapshot ✳️  
 
 You can get details about a Java class of an Android application by running:
 
@@ -238,7 +238,7 @@ You can get current the value of a Java object's field (assuming that there is a
 ![Printing the payload value of the MainActivity](https://user-images.githubusercontent.com/4659186/223048741-91259af4-4fa3-46f7-93f0-6d9ea143ab34.png)
 
 
-## Useful utilities 
+## ✳️ Useful utilities ✳️  
 
 Medusa provides additional commands that can be use automate boring processes. These commands include:
 
@@ -276,7 +276,7 @@ Medusa provides additional commands that can be use automate boring processes. T
 
 - `reload [-r recipe_file]` reloads the medusa modules. Use it, when you change a module and you want to instantly reload it. Add the "-r recipe_file" option to load a previous session (see saving a session).  
 
-## Saving a session 
+## ✳️ Saving a session ✳️ 
 
 You can save a session by typing `export session-name-file`
 
