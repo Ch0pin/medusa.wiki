@@ -296,13 +296,13 @@ Medusa simplifies the creation of complex Frida scripts using modules but this d
 
 When you running the `compile` command in Medusa, the stashed modules and scratchpad code will be unified under a single script which can be found under the medusa/ directory. This file is called _agent.js_ and consists of two main parts: 
 
-- A set of JS methods which can be used by any module 
-- The final js code that Frida will use
+- A set of "common" JS methods which can be used by any module which will be stashed and compiled
+- The JS code fetched from the stashed modules and contains the "hooks"
 
 
-### Common js methods
+### Common JS methods
 
-The JS methods in the compiled script are imported from the /medusa/libraries/utils.js which you can edit in order to add your own methods or remove the ones that don't find useful. By the time of writing this wiki, some of the most important methods are indexed below:
+The set of JS methods in the compiled script are imported from the /medusa/libraries/utils.js which you can edit in order to add your own methods or remove the ones that don't find useful. By the time of writing this wiki, some of the most important methods are indexed below:
 
 - _enumerateModules_ : used to enumerate the application's loaded native libraries 
 - _getApplicationContext_ : returns the application's context
@@ -328,9 +328,9 @@ The currently supported colors are: Black, Blue, Cyan, Gray, Green, Purply, Red 
 
 > You can use any of these methods within your modules by adding a reference to them to the scratchpad or to a module (in case you are creating one). 
 
-### The active Frida JS code
+### The JS code fetched from the stashed modules
 
-The active JS code that the Frida agent will run can be found in the _agent.js_ file under `AGENT SCRIPT STARTS HERE` comment:
+The JS hooks that Frida agent will use can be found in the _agent.js_ file under `AGENT SCRIPT STARTS HERE` comment:
 
 
 <img width="640" alt="Screenshot 2023-03-07 at 07 07 35" src="https://user-images.githubusercontent.com/4659186/223349303-7969bb15-9446-45be-8379-f4f8d9bf7ffc.png">
