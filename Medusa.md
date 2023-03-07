@@ -289,6 +289,47 @@ This command will save the current stashed modules and whatever is in the scratc
 
 # Advanced Usage
 
-TODO
+Medusa simplifies the creation of complex Frida scripts using modules but this doesn't mean that you will be be missing any of the flexibility that Frida offers. In this section we will see how you can interfere to the script creation process more radically by creating your own modules, improving the final script and many more. 
+
+
+## ✳️ The agent.js ✳️ 
+
+When you running the `compile` command in Medusa, the stashed modules and scratchpad code will be unified under a single script which can be found under the medusa/ directory. This file is called _agent.js_ and consists of two main parts: 
+
+- A set of JS methods which can be used by any module 
+- The final js code that Frida will use
+
+
+### Common js methods
+
+The JS methods in the compiled script are imported from the /medusa/libraries/utils.js which you can edit in order to add your own methods or remove the ones that don't find useful. By the time of writing this wiki, some of the most important methods are indexed below:
+
+- _enumerateModules_ : used to enumerate the application's loaded native libraries 
+- _getApplicationContext_ : returns the application's context
+- _displayAppInfo_ : logs useful information about an application (is added by default in the compiled script)
+- _traceClass_ : used to trace the methods of a given class 
+- _traceMethod_ : used to trace a given method
+- _describeJavaClass_ : used to log details about a given class 
+- _getJNIFunctionAdress_ : returns the address of a JNI function
+- _dumpIntent_ : displays info about a given intent
+- _printBacktrace_ : displays the call trace up to a specific method
+- __byteArraytoHexString_ : returns a hex string given a byte array
+- _hexToAscii_ : returns a string given a hex pattern which can consists of printable characters
+- _byteArrayToString_ : returns a string given a byte array of printable chars
+- _colorLog_ : see below
+
+colorLog is method which you will see a lot of times within the modules as well as the compiled script. This method is used to color a text displayed by the compiled script's log. To call this method you simply type:
+
+```js
+colorLog('THIS TEXT WILL BE YELLOW ', {c:Color.Yellow}) 
+````
+
+The currently supported colors are: Black, Blue, Cyan, Gray, Green, Purply, Red and Yellow
+
+> You can use any of these methods within your modules by adding a reference to them to the scratchpad or to a module (in case you are creating one). 
+
+
+
+
 
 
