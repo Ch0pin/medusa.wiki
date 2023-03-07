@@ -362,5 +362,35 @@ You can also do your changes during an active session:
 
 ![reload a script](https://user-images.githubusercontent.com/4659186/223354910-d5ed41fc-52ff-4abc-8618-0a6a3bac7882.png)
 
+### Creating a Medusa Module:
 
+(Credits [@cryptax](https://github.com/cryptax))
 
+A Medusa module is essentially a Frida script on steroids combined with multiple ready-made javascript functions that may enhance the final output. Assume that you found a super cool frida script online or you have many of them that you want to save in a classified manner:
+
+1. Remove Frida script's prologue / epilogue by changing it
+
+FROM:
+
+````
+	Java.perform(function() {
+
+		var hook = Java.use("com.foo.bar");
+    
+		hook.function.implementation = function() {
+			console.log("Info: entered target method");		
+               }
+
+	});  
+````
+
+TO:
+
+````
+		var hook = Java.use("com.foo.bar");
+    
+		hook.function.implementation = function() {
+			console.log("Info: entered target method");		
+                 }
+
+````
