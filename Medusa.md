@@ -342,6 +342,25 @@ That being said you can view or edit the compiled script just like an ordinary F
 
 Will print the following:
 
-
 ![helloworld](https://user-images.githubusercontent.com/4659186/223352711-c73e33b3-8873-4d12-a1a4-fd9e03b81629.png)
+
+> **Important**: When you run "compile" in Medusa any changes in the agent.js will be lost and only the stashed module as well as the code under the scratchpad will be inserted. 
+
+The best way to interfere with the agent.js is the following:
+
+- Stash your modules/scratchpad 
+- Compile the script 
+- Edit the agent.js and save it
+- Start the session 
+
+This flow will include any changes made in the agent.js in the created session. 
+
+You can also do your changes during an active session:
+
+- Edit the agent.js and save it
+- Type the 'r' option in the 'in-session' menu:
+
+![reload a script](https://user-images.githubusercontent.com/4659186/223354910-d5ed41fc-52ff-4abc-8618-0a6a3bac7882.png)
+
+
 
