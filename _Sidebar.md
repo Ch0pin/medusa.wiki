@@ -26,4 +26,5 @@ Medusa Wiki
 
 * [Advanced Usage](https://github.com/Ch0pin/medusa/wiki/Medusa#advanced-usage)
   * [The agent.js script](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-the-agentjs-%EF%B8%8F)
+  * [Creating a Medusa module](https://github.com/Ch0pin/medusa/wiki/Medusa#creating-a-medusa-module)
 
