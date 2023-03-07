@@ -433,3 +433,7 @@ That's all ... this module is now accessible via the medusa cli:
 > medusa> show all
 >
 > medusa> use foo_bar_dir/module_for_com_foo_bar
+
+4. **Contribute with a PR**
+
+​if you think that your module can be helpful to other users, do a pull request
