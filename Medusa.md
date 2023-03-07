@@ -328,8 +328,20 @@ The currently supported colors are: Black, Blue, Cyan, Gray, Green, Purply, Red 
 
 > You can use any of these methods within your modules by adding a reference to them to the scratchpad or to a module (in case you are creating one). 
 
+### The active Frida JS code
+
+The active JS code that the Frida agent will run can be found in the _agent.js_ file under `AGENT SCRIPT STARTS HERE` comment:
 
 
+<img width="640" alt="Screenshot 2023-03-07 at 07 07 35" src="https://user-images.githubusercontent.com/4659186/223349303-7969bb15-9446-45be-8379-f4f8d9bf7ffc.png">
+
+That being said you can view or edit the compiled script just like an ordinary Frida script and run it in your Medusa session. For example the following 'edit':
 
 
+<img width="519" alt="Medusa Hello World" src="https://user-images.githubusercontent.com/4659186/223352316-8f8c01e8-a1b1-49be-9e52-64804c388bd4.png">
+
+Will print the following:
+
+
+![helloworld](https://user-images.githubusercontent.com/4659186/223352711-c73e33b3-8873-4d12-a1a4-fd9e03b81629.png)
 
