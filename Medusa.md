@@ -394,7 +394,7 @@ TO:
                  }
 
 ````
-2. **Insert the modified code in the "code" segment of the following json object:** Do not forget to escape all 
+2. Insert the modified code in the "code" segment of the following json object:** Do not forget to escape all 
 quotes (`\"`):
 
    ```json
@@ -418,7 +418,7 @@ quotes (`\"`):
    }
    ```
 
-3. **Save the result to the /medusa/modules directory**
+3. Save the result to the /medusa/modules directory
 
 If you think that your module can be classified in one's of Medusa's categories (e.g. http_communications), save your module as .med under the corresponding folder:
 
@@ -434,6 +434,6 @@ That's all ... this module is now accessible via the medusa cli:
 >
 > medusa> use foo_bar_dir/module_for_com_foo_bar
 
-4. **Contribute with a PR**
+4. Contribute with a PR
 
 ​If you think that your module can be helpful to other users, do a pull request
