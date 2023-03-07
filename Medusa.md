@@ -394,3 +394,42 @@ TO:
                  }
 
 ````
+2. **Insert the modified code in the "code" segment of the following json object:** Do not forget to escape all 
+quotes (`\"`):
+
+   ```json
+   {
+       "Name": "foo_bar_dir/module_for_com_foo_bar",
+       "Description": "What your module does ?",
+       "Help": " How your module works ?",
+       "Code": 
+     "
+       
+       
+   		var hook = Java.use(\"com.foo.bar\");
+       
+   		hook.function.implementation = function() {
+   			console.log(\"Info\\n: entered target method\");		
+       }
+       
+        
+       
+       "
+   }
+   ```
+
+3. **Save the result to the /medusa/modules directory**
+
+If you think that your module can be classified in one's of Medusa's categories (e.g. http_communications), save your module as .med under the corresponding folder:
+
+```
+/medusa/modules/foo_bar_dir/module_for_com_foo_bar.med
+```
+
+ Or if you think your modulde can be classified to an already existing category, add it to the corresponding folder (e.g. /medusa/modules/http_communications)
+
+That's all ... this module is now accessible via the medusa cli:
+
+> medusa> show all
+>
+> medusa> use foo_bar_dir/module_for_com_foo_bar
