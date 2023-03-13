@@ -39,3 +39,7 @@ mango> import base.apk
 After doing so, mango will parse the APK and add db entries for its activities, services, receivers, providers, deeplinks, intent filters, permissions and resource strings. Out of mango, you can open the session file using a SQLite editor:
 
 <img width="643" alt="opening a session with a sqlite editor" src="https://user-images.githubusercontent.com/4659186/224645157-94a28f9c-b3cc-4f89-9729-f14d564c6ca1.png">
+
+# Working with application components 
+
+> Under construction !
