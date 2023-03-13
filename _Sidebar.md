@@ -31,3 +31,5 @@ Medusa Wiki
   * [Creating a Medusa module](https://github.com/Ch0pin/medusa/wiki/Medusa#creating-a-medusa-module)
 
 [Mango](https://github.com/Ch0pin/medusa/wiki/Mango)
+* [Starting a session](https://github.com/Ch0pin/medusa/wiki/Mango#starting-a-session)
+
