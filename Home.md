@@ -302,3 +302,12 @@ To load back this session use one of the following options:
 2 Continue an existing session
 3 Exit
 ````
+
+### ↘️ Loading an application
+
+* You can import:
+  * A downloaded APK: `mango> import /full/path/to/foo.apk`
+  * An APK installed in the connected device: `mango> pull package_name` and then `mango>import base.apk`
+* Or reload an APK that has already been analysed
+  * `mango> load package_name`
+
