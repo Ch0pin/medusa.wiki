@@ -284,3 +284,8 @@ To load back this session use one of the following options:
 
 - `medusa> reload -r file-name`
 
+
+***
+
+
+## Quick start guide (Mango)
