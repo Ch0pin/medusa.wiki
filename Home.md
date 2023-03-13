@@ -2,7 +2,7 @@
 
 ![Medusa Logo Final](https://user-images.githubusercontent.com/4659186/220854944-d106c808-b0ea-4134-89a1-974a8cbc00c5.svg)
 
-## Quick start guide (medusa)
+## Medusa Quick start 
 
 ### ↘️ Summary
 
@@ -288,4 +288,4 @@ To load back this session use one of the following options:
 ***
 
 
-## Quick start guide (Mango)
+## Mango Quick start 
