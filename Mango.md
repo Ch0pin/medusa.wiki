@@ -40,6 +40,14 @@ After doing so, mango will parse the APK and add db entries for its activities, 
 
 <img width="643" alt="opening a session with a sqlite editor" src="https://user-images.githubusercontent.com/4659186/224645157-94a28f9c-b3cc-4f89-9729-f14d564c6ca1.png">
 
+Finally, you can load an APK which has already been analysed using the `load` command followed by the package name:
+
+````
+mango> load package_name
+````
+
+>**Important:** you can always use the tab key after typing a command to see the available options 
+
 # Working with application components 
 
 > Under construction !
