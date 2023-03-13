@@ -289,3 +289,16 @@ To load back this session use one of the following options:
 
 
 ## Mango Quick start 
+
+### ↘️ Starting a session
+
+* You can use an existing session file as an argument to the mango script (./mango session_file) or start mango without arguments and follow the prompt:
+
+````
+--------------------------------------------------
+[?] What do you want to do ?
+--------------------------------------------------
+1 Start a new session
+2 Continue an existing session
+3 Exit
+````
