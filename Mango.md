@@ -18,3 +18,22 @@ Doing so, mango will present the following screen:
 ![session loaded](https://user-images.githubusercontent.com/4659186/224640941-bd9a6ef8-ce87-41ba-8e9e-2573238cbc26.png)
 
 After this, mango will prompt you to connect to an existing mobile device in order to continue your session.
+
+# Importing an APK
+
+There are two ways to import an APK in to the Mango's database. This is either by typing:
+
+````
+mango> import /full/path/to/foo.apk
+````
+
+Or you can pull one from the connected device and then import it:
+
+````
+mango> pull package_name
+````
+
+````
+mango> import base.apk
+````
+
