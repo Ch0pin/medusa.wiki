@@ -1,1 +1,20 @@
 # Starting a session
+
+When starting mango you have the option to start a new session or continue an existing one. A session is nothing more than a **SQLite db file** which is used by Mango to save a batch of parsed APKs. Imagine for example that you are working on a malware family or a vulnerability pattern, then you can import APKs in to a db (we will see how) and perform useful queries among the analysed entries. That being said when you run mango, you have one of the following options:
+
+![mango init](https://user-images.githubusercontent.com/4659186/224638947-24a45d57-4ef5-473e-8a3e-e56039d5c790.png)
+
+If you already have been working on a session you can resume it by giving it as an argument to the mango script:
+
+![mango with given session](https://user-images.githubusercontent.com/4659186/224639976-166030a5-2d6c-47a0-a354-a338c448b045.png)
+
+Mango will present you the already analysed APKs and ask you to choose one:
+
+````
+Enter the index of  application to load: 
+````
+Doing so, mango will present the following screen:
+
+![session loaded](https://user-images.githubusercontent.com/4659186/224640941-bd9a6ef8-ce87-41ba-8e9e-2573238cbc26.png)
+
+After this, mango will prompt you to connect to an existing mobile device in order to continue your session.
