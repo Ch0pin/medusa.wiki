@@ -1,8 +1,7 @@
 Medusa Wiki
 
 [Medusa Quick Start](https://github.com/Ch0pin/medusa/wiki#medusa-quick-start)
-
-[Mango Quick Guide](https://github.com/Ch0pin/medusa/wiki#medusa-quick-start)
+[Mango Quick Guide](https://github.com/Ch0pin/medusa/wiki#mango-quick-start)
 
 [Introduction](https://github.com/Ch0pin/medusa/wiki/Introduction)
 
