@@ -290,6 +290,12 @@ To load back this session use one of the following options:
 
 ## Mango Quick start 
 
+### ↘️ Summary
+
+<img width="816" alt="man 1" src="https://user-images.githubusercontent.com/4659186/224650361-a0615219-497a-4f8a-983c-340216c222e8.png">
+<img width="816" alt="man 2" src="https://user-images.githubusercontent.com/4659186/224650939-0cc557e0-f09b-4f05-b79e-53b57a6fdc7f.png">
+<img width="816" alt="man 3" src="https://user-images.githubusercontent.com/4659186/224651347-cfe3e918-1208-445f-a2c3-9355e5afb360.png">
+
 ### ↘️ Starting a session
 
 * You can use an existing session file as an argument to the mango script (./mango session_file) or start mango without arguments and follow the prompt:
@@ -298,6 +304,7 @@ To load back this session use one of the following options:
 --------------------------------------------------
 [?] What do you want to do ?
 --------------------------------------------------
+
 1 Start a new session
 2 Continue an existing session
 3 Exit
@@ -310,4 +317,5 @@ To load back this session use one of the following options:
   * An APK installed in the connected device: `mango> pull package_name` and then `mango>import base.apk`
 * Or reload an APK that has already been analysed
   * `mango> load package_name`
+
 
