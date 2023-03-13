@@ -1,1 +1,1 @@
-.
+# Starting a session
