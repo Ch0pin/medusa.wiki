@@ -292,9 +292,9 @@ To load back this session use one of the following options:
 
 ### ↘️ Summary
 
-<img width="816" alt="man 1" src="https://user-images.githubusercontent.com/4659186/224650361-a0615219-497a-4f8a-983c-340216c222e8.png">
-<img width="816" alt="man 2" src="https://user-images.githubusercontent.com/4659186/224650939-0cc557e0-f09b-4f05-b79e-53b57a6fdc7f.png">
-<img width="816" alt="man 3" src="https://user-images.githubusercontent.com/4659186/224651347-cfe3e918-1208-445f-a2c3-9355e5afb360.png">
+<img width="825" alt="man 1" src="https://user-images.githubusercontent.com/4659186/224650361-a0615219-497a-4f8a-983c-340216c222e8.png">
+<img width="825" alt="man 2" src="https://user-images.githubusercontent.com/4659186/224650939-0cc557e0-f09b-4f05-b79e-53b57a6fdc7f.png">
+<img width="825" alt="man 3" src="https://user-images.githubusercontent.com/4659186/224651347-cfe3e918-1208-445f-a2c3-9355e5afb360.png">
 
 ### ↘️ Starting a session
 
