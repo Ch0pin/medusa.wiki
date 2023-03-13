@@ -32,4 +32,4 @@ Medusa Wiki
 
 [Mango](https://github.com/Ch0pin/medusa/wiki/Mango)
 * [Starting a session](https://github.com/Ch0pin/medusa/wiki/Mango#starting-a-session)
-
+* [Importing an APK](https://github.com/Ch0pin/medusa/wiki/Mango#importing-an-apk)
