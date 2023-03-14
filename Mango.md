@@ -100,4 +100,27 @@ Example:
 
 # Interacting with application components
 
+* You can force the currently loaded application to start an activity by typing `start` followed by tab or the full name of an activity:
 
+<img width="391" alt="Screenshot 2023-03-14 at 07 59 41" src="https://user-images.githubusercontent.com/4659186/224933801-cca8287e-5528-45c1-b7f4-739adb4765fe.png">
+
+* Similarly you can force the application to start a service by typing `startsrv` followed by tab or the full name of a service:
+
+<img width="758" alt="Screenshot 2023-03-14 at 08 01 37" src="https://user-images.githubusercontent.com/4659186/224934244-df17878f-c6ec-4758-b50f-eb706966c40c.png">
+
+* To stop a service, type: `stopsrv` followed by tab or the full name of the service.
+
+> Note: The components don't have to be exported 
+
+* To trigger a deeplink, type `deeplink` followed by tab or the full uri of the deeplink:
+
+<img width="1036" alt="Screenshot 2023-03-14 at 08 09 06" src="https://user-images.githubusercontent.com/4659186/224936186-ca208130-cf21-41be-ad1a-138288a80316.png">
+
+* Additionally, you can kill or start an application by typing `kill` or `spawn` respectively followed by the application's name:
+
+`mango> kill com.example.package`
+
+
+
+
+ 
