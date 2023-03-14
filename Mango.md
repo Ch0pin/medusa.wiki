@@ -98,3 +98,6 @@ Example:
 
 <img width="851" alt="Screenshot 2023-03-14 at 07 49 13" src="https://user-images.githubusercontent.com/4659186/224931223-f58755b1-bd94-4b8e-b4b1-74429900a696.png">
 
+# Interacting with application components
+
+
