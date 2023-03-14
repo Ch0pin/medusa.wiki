@@ -332,16 +332,42 @@ Other options are: **activityAlias, services, receivers, providers, permissions,
 
 Using the -e (when applicable) will print only the exported components. 
 
-* Further than that, the show command supports the following additional options:
+* Further than that, the `show` command supports the following additional options:
 
- * exposure : Prints the application's "attack surface", including deeplinks, exported activities, activity aliases, services, receivers and providers.
- * info : Prints handy information about the loaded application
- * strings : Prints the application's string resources
- * database : Prints the structure of the database file. The output can be used to construct raw sql queries (see query command).
- * applications : This option can be used to load a different application or manage the existing applications.
+   * exposure : Prints the application's "attack surface", including deeplinks, exported activities, activity aliases, services, receivers and providers.
+   * info : Prints handy information about the loaded application
+   * strings : Prints the application's string resources
+   * database : Prints the structure of the database file. The output can be used to construct raw sql queries (see query command).
+   * applications : This option can be used to load a different application or manage the existing applications.
 
+### ↘️ Interacting with the application
 
+* You can force the currently loaded application to start an activity by typing start followed by tab or the full name of an activity:
 
+````
+mango> start com.foo.bar.ActivityA
+````
+* Similarly you can force the application to start a service by typing startsrv followed by tab or the full name of a service:
 
+````
+mango> startsrv com.foo.bar.serviceA
+````
+Or stop a service by typing:
+
+````
+mango> stopsrv com.foo.bar.serviceA
+````
+
+* To trigger a deeplink, type deeplink followed by tab or the full uri of the deeplink:
+
+````
+mango> deeplink example://mywebview
+````
+
+* Additionally, you can kill or start an application by typing kill or spawn respectively followed by the application's name:
+
+````
+mango> spawn com.example.package
+````
 
 
