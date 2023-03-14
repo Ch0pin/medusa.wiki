@@ -318,3 +318,30 @@ To load back this session use one of the following options:
 * Or reload an APK that has already been analysed
   * `mango> load package_name`
 
+### ↘️ Working with application components
+
+* You can view an application's components (activities, services etc.) by using the `show` command followed by the component type.
+
+Example:
+
+````
+mango> show activities 
+````
+
+Other options are: **activityAlias, services, receivers, providers, permissions, deeplinks and intentFilters**. 
+
+Using the -e (when applicable) will print only the exported components. 
+
+* Further than that, the show command supports the following additional options:
+
+ * exposure : Prints the application's "attack surface", including deeplinks, exported activities, activity aliases, services, receivers and providers.
+ * info : Prints handy information about the loaded application
+ * strings : Prints the application's string resources
+ * database : Prints the structure of the database file. The output can be used to construct raw sql queries (see query command).
+ * applications : This option can be used to load a different application or manage the existing applications.
+
+
+
+
+
+
