@@ -50,4 +50,51 @@ mango> load package_name
 
 # Working with application components 
 
-> Under construction !
+After loading an application mango will parse the AndroidManifest and create entries in your session db for the application's components. You can start exploring these components using the `show` command followed by one of the following options:
+
+- activities, e.g. `mango> show activities` 
+
+Prints the application's activities in the following form:
+
+<img width="516" alt="Screenshot 2023-03-14 at 07 25 27" src="https://user-images.githubusercontent.com/4659186/224925945-05b19127-a30f-4e30-ad05-8cf5d97c024f.png">
+
+You can filter for exported only activities by using the `-e` additional option. The  `activityAlias`, `services`, `receivers`, `providers`, `permissions`, `deeplinks` and `intentFilters` work in exactly similar way. 
+
+- exposure, e.g. `mango> show exposure` 
+
+Prints the application's "attack surface", including deeplinks, exported activities, activity aliases, services, receivers and providers:
+
+<img width="832" alt="Screenshot 2023-03-14 at 07 32 45" src="https://user-images.githubusercontent.com/4659186/224927596-bd55802a-6af9-47c1-bf54-392179e06703.png">
+
+- info, e.g. `mango> show info`
+
+Prints handy information about the loaded application:
+
+<img width="657" alt="Screenshot 2023-03-14 at 07 37 25" src="https://user-images.githubusercontent.com/4659186/224928501-0410161f-264b-4d69-b257-eceb7a63c81b.png">
+
+- manifest, e.g. `mango> show info`
+
+Prints the application's manifest
+
+- strings, e.g. `mango> show strings`
+
+Prints the application's string resources
+
+<img width="600" alt="Screenshot 2023-03-14 at 07 40 37" src="https://user-images.githubusercontent.com/4659186/224929167-e931e3a6-5439-405d-a33b-27c0a78784dc.png">
+
+- database, e.g. `mango> show database`
+
+Prints the structure of the database file. The output can be used to construct raw sql queries (see `query` command).
+
+- applications, e.g. `mango> show applications`
+
+This option can be used to load a different application or manage the existing applications:
+
+<img width="814" alt="Screenshot 2023-03-14 at 07 46 11" src="https://user-images.githubusercontent.com/4659186/224930528-8dad222e-618d-43ec-9485-ae65899601d7.png">
+
+>Important: mango as well as medusa supports the redirection of the output to another command using common pipes. 
+
+Example:
+
+<img width="851" alt="Screenshot 2023-03-14 at 07 49 13" src="https://user-images.githubusercontent.com/4659186/224931223-f58755b1-bd94-4b8e-b4b1-74429900a696.png">
+
