@@ -318,4 +318,3 @@ To load back this session use one of the following options:
 * Or reload an APK that has already been analysed
   * `mango> load package_name`
 
-
