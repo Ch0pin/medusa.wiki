@@ -151,3 +151,13 @@ Mango provides multiple commands that can help you to interact with a mobile dev
 ![Screenshot 2023-03-15 at 07 15 39](https://user-images.githubusercontent.com/4659186/225234217-e4c4f60d-e233-40bf-b1cc-c38ded83dd0a.png)
 
 ![Screenshot 2023-03-15 at 07 17 45](https://user-images.githubusercontent.com/4659186/225234896-9f238323-6133-4b91-935e-1d82b599220c.png)
+
+* To get a screenshot, type `screencap -o [filename.png]`
+
+* To run a shell command to the connected device, type: `cc [command]`:
+
+![Screenshot 2023-03-15 at 07 23 00](https://user-images.githubusercontent.com/4659186/225235964-d76d133a-7779-451c-8bc8-c287deb41339.png)
+
+* You can send a notification to the device by typing `notify notification_title notification_body`. The command requires the installation of the medusa agent which can be done by using the `ìnstallagent` command. 
+
+
