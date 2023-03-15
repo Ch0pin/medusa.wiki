@@ -391,3 +391,6 @@ mango> spawn com.example.package
 * To get a screenshot, type `screencap -o [filename.png]`
 * To run a shell command to the connected device, type: `cc [command]`
 * You can send a notification to the device by typing notify notification_title notification_body. The command requires the installation of the medusa agent which can be done by using the `ìnstallagent` command.
+
+
+
