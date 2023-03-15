@@ -35,4 +35,5 @@ Medusa Wiki
 * [Importing an APK](https://github.com/Ch0pin/medusa/wiki/Mango#importing-an-apk)
 * [Working with application components](https://github.com/Ch0pin/medusa/wiki/Mango#working-with-application-components)
 * [Interacting with application components](https://github.com/Ch0pin/medusa/wiki/Mango#interacting-with-application-components)
+* [Interacting with the device](https://github.com/Ch0pin/medusa/wiki/Mango#interacting-with-the-device)
 
