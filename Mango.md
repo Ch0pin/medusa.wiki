@@ -160,4 +160,17 @@ Mango provides multiple commands that can help you to interact with a mobile dev
 
 * You can send a notification to the device by typing `notify notification_title notification_body`. The command requires the installation of the medusa agent which can be done by using the `ìnstallagent` command. 
 
+# Patching an APK
+
+* You can set the debuggable flag to `true` of a given APK by typing `patch /full/path/to/foo.apk`. This option requires the apksigner and zipalign to be installed in the device. If they aren't mango will download them locally and use them. 
+
+* Setting the debuggable flag can give you (among others) the option to dynamically debug an APK. You can do that by using the `jdwp [package name]` command or (out of mango) you can use Android studio or the latest jadx version.   
+
+* Finally, you can use the `trace` followed by one of the options below to start a frida-trace session:
+ * `-j` to trace all the functions of a java class. Example: `trace -j com.myapp.name* // Trace all the functions of the com.myapp.name* class`
+ * `-n` to trace a native function. Example: `trace -n name*`
+ * `-a` to trace the all the functions of a native library. Example `trace -a libfoo.so`
+
+
+
 
