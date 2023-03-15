@@ -135,7 +135,7 @@ Mango provides multiple commands that can help you to interact with a mobile dev
   * `set ip:port` to set a proxy configuration. Adding -t (e.g. `mango> proxy set -t 192.168.1.2:8080` will set a transparent proxy
   * `reset` will clear the device's proxy 
 
-Examples:
+**Examples:**
 
 ![Screenshot 2023-03-15 at 06 48 17](https://user-images.githubusercontent.com/4659186/225228700-084ae226-56ef-452e-a584-1fd754b1dc9f.png)
 
@@ -146,3 +146,8 @@ Examples:
 
 ![busybox session](https://user-images.githubusercontent.com/4659186/225230569-846edda8-1b14-44a1-9bb2-aa0639cd65d0.png)
 
+* To get a package specific logcat, type `logcat [package name]`. You can also get the device's native logs by using `nlog` or the Java crash logs by using `jlog`:
+
+![Screenshot 2023-03-15 at 07 15 39](https://user-images.githubusercontent.com/4659186/225234217-e4c4f60d-e233-40bf-b1cc-c38ded83dd0a.png)
+
+![Screenshot 2023-03-15 at 07 17 45](https://user-images.githubusercontent.com/4659186/225234896-9f238323-6133-4b91-935e-1d82b599220c.png)
