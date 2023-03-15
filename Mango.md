@@ -120,7 +120,26 @@ Example:
 
 `mango> kill com.example.package`
 
+# Interacting with the device
+
+Mango provides multiple commands that can help you to interact with a mobile device or emulator in multiple ways. What follows is a full list of the relative commands and their usage:
+
+* You can install an application by using the `mango> install /full/path/to/foo.ak` or uninstall one by typing `mango> uninstall [package name]`
+* To install a burp certificate, type `installBurpCert` and follow the steps indicated by mango 
+* To modify the device's proxy settings, type `proxy` followed by one of the following options:
+  * `get` to print the current proxy configuration
+  * `set ip:port` to set a proxy configuration. Adding -t (e.g. `mango> proxy set -t 192.168.1.2:8080` will set a transparent proxy
+  * `reset` will clear the device's proxy 
+
+Examples:
+
+![Screenshot 2023-03-15 at 06 48 17](https://user-images.githubusercontent.com/4659186/225228700-084ae226-56ef-452e-a584-1fd754b1dc9f.png)
+
+![Screenshot 2023-03-15 at 06 50 07](https://user-images.githubusercontent.com/4659186/225229050-1cac3ed2-40f1-428d-9d44-6327bf7944b9.png)
+
+* To start an interactive adb session, type `adb`
+* To start an interactive shell with busybox support type `box` and follow the given instructions:
+
+![busybox session](https://user-images.githubusercontent.com/4659186/225230569-846edda8-1b14-44a1-9bb2-aa0639cd65d0.png)
 
 
-
- 
