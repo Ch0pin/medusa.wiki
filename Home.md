@@ -340,6 +340,10 @@ Using the -e (when applicable) will print only the exported components.
    * database : Prints the structure of the database file. The output can be used to construct raw sql queries (see query command).
    * applications : This option can be used to load a different application or manage the existing applications.
 
+* You can issue "raw" SQL queries to the db of your current session by typing `query` followed by the query body:
+
+`query select permission, type from Permissions where app_sha256="a2e5bfac992ecac9c3b7013294936517330e9f6b2cfb1b6b98bf9a366eb31ff0"`
+
 ### ↘️ Interacting with the application
 
 * You can force the currently loaded application to start an activity by typing start followed by tab or the full name of an activity:
