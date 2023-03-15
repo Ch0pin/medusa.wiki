@@ -92,6 +92,10 @@ This option can be used to load a different application or manage the existing a
 
 <img width="814" alt="Screenshot 2023-03-14 at 07 46 11" src="https://user-images.githubusercontent.com/4659186/224930528-8dad222e-618d-43ec-9485-ae65899601d7.png">
 
+You can issue "raw" SQL queries to the db of your current session by typing `query` followed by the query body:
+
+![Screenshot 2023-03-15 at 07 05 58](https://user-images.githubusercontent.com/4659186/225232405-86a42ee3-d068-40c9-b561-2bbd8b10c749.png)
+
 >Important: mango as well as medusa supports the redirection of the output to another command using common pipes. 
 
 Example:
@@ -141,5 +145,4 @@ Examples:
 * To start an interactive shell with busybox support type `box` and follow the given instructions:
 
 ![busybox session](https://user-images.githubusercontent.com/4659186/225230569-846edda8-1b14-44a1-9bb2-aa0639cd65d0.png)
-
 
