@@ -342,7 +342,9 @@ Using the -e (when applicable) will print only the exported components.
 
 * You can issue "raw" SQL queries to the db of your current session by typing `query` followed by the query body:
 
-`query select permission, type from Permissions where app_sha256="a2e5bfac992ecac9c3b7013294936517330e9f6b2cfb1b6b98bf9a366eb31ff0"`
+```
+query select permission, type from Permissions where app_sha256="a2e5bfac992ecac9c3b7013294936517330e9f6b2cfb1b6b98bf9a366eb31ff0"
+```
 
 ### ↘️ Interacting with the application
 
@@ -374,4 +376,18 @@ mango> deeplink example://mywebview
 mango> spawn com.example.package
 ````
 
+### ↘️ Interacting with the device
 
+* To install an application use the `mango> install /full/path/to/foo.ak` 
+* To uninstall an application use the `mango> uninstall [package name]`
+* To install a burp certificate, type `installBurpCert` and follow the steps indicated by mango
+* To modify the device's proxy settings, type `proxy` followed by one of the following options:
+ * get to print the current proxy configuration
+ * set ip:port to set a proxy configuration. Adding -t (e.g. mango> proxy set -t 192.168.1.2:8080 will set a transparent proxy
+ * reset will clear the device's proxy
+* To start an interactive adb session, type `adb`
+* To start an interactive shell with busybox support type `box` and follow the given instructions
+* To get a package specific logcat, type `logcat [package name]`. You can also get the device's native logs by using `nlog` or the Java crash logs by using `jlog`
+* To get a screenshot, type `screencap -o [filename.png]`
+* To run a shell command to the connected device, type: `cc [command]`
+* You can send a notification to the device by typing notify notification_title notification_body. The command requires the installation of the medusa agent which can be done by using the `ìnstallagent` command.
