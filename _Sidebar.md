@@ -4,6 +4,8 @@ Medusa Wiki
 
 [Mango Quick Guide](https://github.com/Ch0pin/medusa/wiki#mango-quick-start)
 
+[Contributing](https://github.com/Ch0pin/medusa/wiki#contributing)
+
 [Introduction](https://github.com/Ch0pin/medusa/wiki/Introduction)
 
 * [Installation](https://github.com/Ch0pin/medusa/wiki/Introduction#installation)
