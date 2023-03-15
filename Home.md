@@ -405,5 +405,17 @@ mango> spawn com.example.package
  * `-n` to trace a native function. Example: `trace -n name*`
  * `-a` to trace the all the functions of a native library. Example `trace -a libfoo.so`
 
+## Contributing
 
+You can contribute to this project by:
 
+* Making a pull request to add a cool feature or make an improvement
+* Creating a medusa module (see [how to](https://github.com/Ch0pin/medusa/wiki/Medusa#creating-a-medusa-module))
+* Reporting an error/issue
+* Suggesting an improvement
+* Making this project more popular by sharing it or giving a star
+* Buying a treat:
+
+Bitcoin (BTC) Address: bc1qhun6a7chkav6mn8fqz3924mr8m3v0wq4r7jchz
+
+Ethereum (ETH) Address: 0x0951D1DD2C9F57a9401BfE7D972D0D5A65e71dA4
