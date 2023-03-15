@@ -392,5 +392,18 @@ mango> spawn com.example.package
 * To run a shell command to the connected device, type: `cc [command]`
 * You can send a notification to the device by typing notify notification_title notification_body. The command requires the installation of the medusa agent which can be done by using the `ìnstallagent` command.
 
+### ↘️ Patching an APK
+
+* Set the debuggable flag to true of a given APK: `patch /full/path/to/foo.apk` 
+> This option requires the apksigner and zipalign to be installed in the device. If they aren't mango will download them locally and use them.
+
+* Dynamically debug an app using the `jdwp [package name]`
+
+* Start a frida-trace session, using the `trace` command and one of the following options:
+
+ * `-j` to trace all the functions of a java class. Example: `trace -j com.myapp.name* // Trace all the functions of the com.myapp.name* class`
+ * `-n` to trace a native function. Example: `trace -n name*`
+ * `-a` to trace the all the functions of a native library. Example `trace -a libfoo.so`
+
 
 
