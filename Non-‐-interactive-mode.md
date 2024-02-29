@@ -15,14 +15,7 @@ To execute Medusa in non-interactive mode, you might use a command like the foll
 ```sh
 medusa --not-interactive -p com.foo.bar -t 60 -s output.log -m recipe.txt -d dev-123
 ```
-
-This command configures Medusa to instrument the application identified by `com.foo.bar`, running on the device `dev-123`. It will execute for 60 seconds, utilising the modules specified in `recipe.txt`, and save the resulting logs to `output.log`.
-
----
-
-### Need to know
-
-Certainly! Here's an improved version of your instructions, formatted in Markdown:
+This command sets up Medusa to analyze the application `com.foo.bar` on the device `dev-123`. It runs for 60 seconds, using the modules listed in `recipe.txt`, and records the session's output in `output.log`. Additionally, a screen recording of the device during the application's execution will be saved in the same directory as `output.log`, providing a comprehensive view of the application's behavior during analysis.
 
 ---
 
