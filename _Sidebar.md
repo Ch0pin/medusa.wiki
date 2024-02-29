@@ -27,6 +27,7 @@ Medusa Wiki
   * [Getting Class and Object snapshots](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-getting-a-java-class-and-object-snapshot-%EF%B8%8F)
   * [Useful utilities](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-useful-utilities-%EF%B8%8F)
   * [Saving a session (recipe)](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-saving-a-session-%EF%B8%8F)
+* [Non Interactive mode](https://github.com/Ch0pin/medusa/wiki/Non-%E2%80%90-interactive-mode)
 
 * [Advanced Usage](https://github.com/Ch0pin/medusa/wiki/Medusa#advanced-usage)
   * [The agent.js script](https://github.com/Ch0pin/medusa/wiki/Medusa#%EF%B8%8F-the-agentjs-%EF%B8%8F)
